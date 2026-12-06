@@ -1,23 +1,23 @@
 ---
 layout: page
-title: Sports Cam AI
+title: Sports Camera AI
 permalink: /sportscamai/
-description: Support for Sports Cam AI, the two-iPhone camera for indoor games.
+description: Support for Sports Camera AI, the two-iPhone camera for indoor games.
 ---
 
-Sports Cam AI films indoor games from the sideline. Mount two iPhones side by side on one tripod, pair them by scanning a code, and press record on one. Each phone films its half of the court. Short chirps from the phones line the two videos up, and your team's server joins the halves into a follow video that pans with the play.
+Sports Camera AI films indoor games from the sideline. Mount two iPhones side by side on one tripod, pair them by scanning a code, and press record on one. Each phone films its half of the court. Short chirps from the phones line the two videos up, and your team's server joins the halves into a follow video that pans with the play.
 
 One phone works too: record, watch and export straight from the phone.
 
 ## Help
 
-**The camera button is greyed out.** Look at "Before you record" on the first screen. Allow camera and microphone access, or turn them back on in Settings > Sports Cam AI.
+**The camera button is greyed out.** Look at "Before you record" on the first screen. Allow camera and microphone access, or turn them back on in Settings > Sports Camera AI.
 
-**"Not tested with Sports Cam AI yet".** Your iPhone can record, but this model has not been checked yet. Please tell us how it went.
+**"Not tested with Sports Camera AI yet".** Your iPhone can record, but this model has not been checked yet. Please tell us how it went.
 
 **The picture is black, or there is no sound.** Stop any screen mirroring or screen sharing from the phone to a Mac, then reopen the camera. iOS sends the app blank frames while the screen is being mirrored.
 
-**The phones will not pair.** Both phones need the app open, Wi-Fi and Bluetooth turned on, and local network access allowed (Settings > Sports Cam AI > Local Network).
+**The phones will not pair.** Both phones need the app open, Wi-Fi and Bluetooth turned on, and local network access allowed (Settings > Sports Camera AI > Local Network).
 
 **Games is empty.** Games shows follow videos from a server your club runs on its own computer. Type its address under Games > Server. The phone and the server must be on the same Wi-Fi, unless the server is on the internet over HTTPS.
 

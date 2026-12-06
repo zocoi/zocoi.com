@@ -1,13 +1,13 @@
 ---
 layout: plain-page
-title: Sports Cam AI privacy policy
+title: Sports Camera AI privacy policy
 permalink: /sportscamai/privacy/
-description: What the Sports Cam AI app does with your information.
+description: What the Sports Camera AI app does with your information.
 ---
 
 Last updated: 5 December 2026
 
-Sports Cam AI is made by {{ site.sportscamai.developer }} ("we"). This policy explains what the app does with your information.
+Sports Camera AI is made by {{ site.sportscamai.developer }} ("we"). This policy explains what the app does with your information.
 
 ## What the app records
 
