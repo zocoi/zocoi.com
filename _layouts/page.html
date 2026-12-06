@@ -1,12 +1,8 @@
 ---
 layout: default
 ---
-<article class="container prose page">
-  <header class="page-head">
-    <h1>{{ page.title }}</h1>
-  </header>
-  {% if page.app_cta and site.sportscamai.app_store_url != "" %}
-    <p class="page-cta"><a class="button" href="{{ site.sportscamai.app_store_url }}">Download on the App Store</a></p>
-  {% endif %}
+
+<div class="page">
+  <h1 class="page-title">{{ page.title }}</h1>
   {{ content }}
-</article>
+</div>

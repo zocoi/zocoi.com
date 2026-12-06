@@ -1,21 +1,25 @@
 ---
 layout: default
 ---
-<article class="container prose post">
-  <header class="post-head">
-    <p class="post-date"><time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%B %-d, %Y" }}</time></p>
-    <h1>{{ page.title }}</h1>
-  </header>
 
+<div class="post">
+  <h1 class="post-title">{{ page.title }}</h1>
+  <span class="post-date">{{ page.date | date_to_string }}</span>
   {{ content }}
+</div>
 
-  <nav class="post-nav" aria-label="More writing">
-    {% if page.previous %}
-      <a class="post-nav__prev" href="{{ page.previous.url | relative_url }}"><span>Previous</span>{{ page.previous.title }}</a>
-    {% endif %}
-    {% if page.next %}
-      <a class="post-nav__next" href="{{ page.next.url | relative_url }}"><span>Next</span>{{ page.next.title }}</a>
-    {% endif %}
-  </nav>
-  <p class="post-back"><a href="{{ '/blog/' | relative_url }}">All writing</a></p>
-</article>
+<div class="related">
+  <h2>Related Posts</h2>
+  <ul class="related-posts">
+    {% for post in site.related_posts limit:3 %}
+      <li>
+        <h3>
+          <a href="{{ site.baseurl }}{{ post.url }}">
+            {{ post.title }}
+            <small>{{ post.date | date_to_string }}</small>
+          </a>
+        </h3>
+      </li>
+    {% endfor %}
+  </ul>
+</div>
