@@ -27,12 +27,6 @@ meta:
   _rest_api_published: 1
   _publicize_pending: 1
   publicize_facebook_url: https://facebook.com/10152914267544924
-author:
-  login: mephis1987
-  email: mephis1987@gmail.com
-  display_name: Hung Dao
-  first_name: ''
-  last_name: ''
 ---
 
 I don't use Launchpad as often since the new Spotlight search is fast and convenient. But I would love to have an organized launchpad. Here is the easiest way to reset it to default settings.

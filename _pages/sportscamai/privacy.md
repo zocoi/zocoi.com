@@ -1,13 +1,13 @@
 ---
-layout: plain-page
-title: Sports Cam AI privacy policy
+layout: page
+title: Sports Camera AI privacy policy
 permalink: /sportscamai/privacy/
-description: What the Sports Cam AI app does with your information.
+description: What the Sports Camera AI app does with your information.
 ---
 
-Last updated: 5 December 2026
+Last updated: 6 December 2026
 
-Sports Cam AI is made by {{ site.sportscamai.developer }} ("we"). This policy explains what the app does with your information.
+Sports Camera AI is made by {{ site.sportscamai.developer }} ("we"). This policy explains what the app does with your information.
 
 ## What the app records
 
@@ -27,7 +27,7 @@ Nothing leaves your phone unless you choose to send it:
 
 We collect nothing. The app has no account, no analytics, no advertising, no tracking and no crash reporting service, and it does not send any information to us.
 
-This policy covers the app only. The zocoi.com website, including this page, uses Google Analytics and Google AdSense, which set cookies in your browser.
+This policy covers the app only. zocoi.com, including this page, has no analytics, advertising or tracking scripts, and sets no cookies.
 
 ## Permissions
 
@@ -49,3 +49,5 @@ If the app starts sending information to us, for example to a hosted rendering s
 ## Contact
 
 [{{ site.sportscamai.email }}](mailto:{{ site.sportscamai.email }})
+
+[Back to support](/sportscamai/)

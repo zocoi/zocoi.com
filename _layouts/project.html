@@ -1,0 +1,39 @@
+---
+layout: default
+---
+<article class="case">
+  <header class="case-head">
+    <div class="container case-head-grid reveal">
+      <div class="case-intro">
+        <h1>{{ page.heading | default: page.title }}</h1>
+        <p class="case-byline">{{ page.label }}</p>
+        <p class="case-lede">{{ page.lede }}</p>
+      </div>
+      <div class="case-meta">
+        <dl class="facts">
+          <div><dt>Role</dt><dd>{{ page.role }}</dd></div>
+          <div><dt>For</dt><dd>{{ page.audience }}</dd></div>
+          <div><dt>Status</dt><dd>{{ page.status }}</dd></div>
+        </dl>
+        <div class="case-actions">
+          {% if page.link %}
+            <a class="button" href="{% if page.external %}{{ page.link }}{% else %}{{ page.link | relative_url }}{% endif %}"{% if page.external %} target="_blank" rel="noopener"{% endif %}>{{ page.link_label }}{% if page.external %} <span aria-hidden="true">↗</span>{% endif %}</a>
+          {% endif %}
+          <a class="text-link" href="{{ '/work/' | relative_url }}">All work <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  {{ content }}
+
+  <nav class="case-next" aria-label="Next project">
+    <div class="container reveal">
+      <a href="{{ page.next_url | relative_url }}">
+        <span class="case-next__label">Next project</span>
+        <strong>{{ page.next_name }}</strong>
+        <span class="case-next__title">{{ page.next_title }} <span aria-hidden="true">→</span></span>
+      </a>
+    </div>
+  </nav>
+</article>

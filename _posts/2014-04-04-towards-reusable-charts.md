@@ -65,12 +65,6 @@ meta:
     style="border:0; padding:0; margin:0; background:transparent;" webkitallowfullscreen="true"
     width="840"></iframe></div>
   _oembed_time_c0c970552d4e244ea5a47f0ba45705aa: 1494279276
-author:
-  login: mephis1987
-  email: mephis1987@gmail.com
-  display_name: Hung Dao
-  first_name: ''
-  last_name: ''
 ---
 
 > What does it mean to create reusable charts? A reusable chart is:

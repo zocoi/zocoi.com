@@ -1,0 +1,109 @@
+# Design
+
+## The idea
+
+On this page, the two things Hung builds for pairs become two fields that share one frame.
+
+zocoi is Vietnamese, roughly _let's watch_ or _let's read together_. Toward June pairs a parent and a child; Sports Camera AI pairs two phones. The home page is a sequence of pairs that resolve into one frame: two project fields in the hero, two work chapters in different compositions, one writing line, one contact stack.
+
+The visual world is **Two Up**: warm paper, near-black ink, deep pine, one serif, square corners. No gradients, shadows, hairlines, eyebrows, index numbers, monospace labels or card grids. Images and fields do the work.
+
+## Surfaces and modes
+
+- **Home** (`/`, `_layouts/home.html`): Experience. The work leads; the interface recedes.
+- **Writing index** (`/blog/`): Read. A masthead with a plain explanation and a dated list.
+- **About** (`/about`): Read. A measured column, not a marketing page.
+- **Sports Camera AI support and privacy**: Read. Searchable answers and a complete policy; the support surface for the app's App Store submission.
+- **Posts** (`/:year/:month/:day/:title`): Read. A 68ch column, retinted code, previous/next.
+- **Legacy pages**: reachable, `noindex`, `sitemap: false`, out of navigation.
+
+## Tokens
+
+```css
+--paper: #f4f1ea;   /* the page and the warm field */
+--paper-2: #ece7dc; /* writing band, quiet alternate row */
+--paper-3: #e2dccd; /* inline code and code blocks */
+--ink: #111513;     /* type and the footer field */
+--ink-2: #3b443d;   /* secondary copy on paper and mint */
+--pine: #1e5b45;    /* primary action, links, one contact row */
+--pine-2: #144534;  /* hover on light surfaces */
+--mint: #e3efe7;    /* Toward June field */
+--night: #0c1210;   /* Sports Camera AI field */
+--night-ink: #eef3ee;
+```
+
+The paper is deliberate: it is the colour of a report card and a printed page, not a default cream. It was chosen with the approved palette and is used as a full field, not a tint behind cards.
+
+Square corners throughout. No `box-shadow`, no gradient, no decorative rule. Borders only where they carry meaning, such as the diagram and real tables in prose.
+
+## Type
+
+One family: **Erode**, self-hosted from `public/fonts/` in weights 400, 400 italic and 500. Fallback is Georgia.
+
+- Display: `clamp(2.15rem, 8.2vw, 6.6rem)` for the home h1, leading 0.9, tracking -0.04em.
+- Chapter heading: `clamp(1.95rem, 3.2vw, 3.5rem)`, leading 0.98.
+- Lead: 17–20px, 1.45–1.5.
+- Body: 17px, 1.55.
+- Small: 15–16px; nothing meant to be read goes below 14px.
+- Footer mark: `clamp(6.2rem, 34vw, 31rem)`, leading 0.72, tracking -0.075em.
+
+Headings are sentence case, weighted 500. No all-caps labels, no letterspaced micro-type, no monospace except literal code.
+
+## Layout
+
+- Content width: `min(100% - 2 * --pad, 1440px)`, `--pad: clamp(20px, 4vw, 56px)`.
+- All page content, the hero panel captions and the footer mark share that one pair of margins.
+- Home: h1 and supporting action first; full-bleed 7/5 diptych below; Work; two chapters; About; Writing; full-bleed contact rows; footer. The sections live in `_layouts/home.html` by design; `index.html` supplies only the page metadata.
+- Toward June chapter: 5/7 copy and media on mint, with the report card spanning two rows and the tutor/reading screens stacked beside it.
+- Sports Camera AI chapter: 7/5 media and copy on night, with the court photograph and a two-phone join diagram.
+- About: 4/8, statement and facts left, copy and links right.
+- Writing: 4/8 line, not a card grid.
+- Contact: full-bleed rows alternating pine, paper and mint; text inset to the page margin.
+- Reading surfaces: 68ch measure; the Writing index uses a 7/5 masthead and a two-column date/title list; support pages use a measured column with a plain subtitle.
+
+## The hero pair
+
+Two project panels, one frame:
+
+- Left: mint field, the Toward June report card at full crop, the Hero Quest phone, and the product caption.
+- Right: night field, the indoor-court photograph under a neutral scrim, and the Sports Camera AI caption.
+
+On hover, keyboard focus or press, the hovered panel grows to 7.6/4.4 (Toward June) or 6.4/5.6 (Sports). The report and phone move subtly. With JavaScript off, both panels are visible and linked; nothing is hidden. On narrow screens the panels stay side by side as a pair of postcards, with only the product names visible.
+
+## Motion
+
+- Hero grid expansion, 650ms, `cubic-bezier(.16,1,.3,1)`; report and phone transforms 800ms.
+- Section entrances: Web Animations API, 700ms, 20px rise, 0–140ms stagger, observed at 8% root margin; a 3.5s fallback clears any hidden state. With reduced motion or no JS, content is fully visible.
+- Court photograph: 26s slow drift, scale 1.01–1.07, alternating.
+- Blog rows and read-page sections: CSS entrances, 550–600ms, removed under reduced motion.
+- Footer mark: a view-timeline scale from 0.94 to 1 where supported.
+- Button, link and contact-row feedback; no looping attention animations.
+
+`prefers-reduced-motion: reduce` removes the court drift, the footer scale, the page/list entrances and the panel transitions; all content remains.
+
+## Imagery
+
+- Toward June: real public product screens captured at 2x from towardjune.com and encoded as lossless WebP — the report card, the tutor whiteboard and the Hero Quest reading flow — plus the Hero Quest play screen in the hero phone.
+- Sports Camera AI: the app is pre-release and no app stills were available. The page uses the real indoor-court photograph (CC0, credited in the footer) and a drawn two-phone join diagram. The court is not presented as an app screen.
+- Social card: `public/images/og.png`, a 1200×630 diptych drawn from the real report card and court photo.
+
+No invented customer quotes, metrics, rankings or press. No "first" or "only" claims.
+
+## Accessibility and truth
+
+- AA contrast on body and secondary text. The detector's remaining paper warning is the approved token; the Writing section's cramped-padding note is a geometry false positive (the content is inset 56px). The pager is readable.
+- Visible focus rings; the dark hero Sports panel, project links, footer and accent contact row switch the ring to paper. The accent row uses a negative offset so the ring stays inside its pine field.
+- Semantic landmarks; the h1 precedes the diptych in source and on screen.
+- Real alt text on product screens and the court; decorative hero images are empty and the panel link carries the name.
+- Both the portfolio and the support/privacy pages use the app's name, Sports Camera AI. The existing `/sportscamai/` support URLs and `/work/sports-cam-ai/` case-study path are kept as stable slugs.
+- No analytics, advertising or tracking scripts; the privacy policy says so.
+
+## Known constraints
+
+- The app is pre-release; `sportscamai.app_store_url` is empty and no listing exists yet. The home chapter falls back to a support button; the support page shows the App Store button only when the URL exists.
+- Sports Camera AI is pre-release; app stills are pending and the court photo and diagram are the honest stand-in.
+- No video exists for the page; the slow court drift is the moving picture.
+- The `_redirects` rules for the old `/page2`–`/page10` URLs are explicit and correct for Netlify, but they cannot be exercised locally; a Netlify preview test is still required.
+- `assets/d3.unconf.pdf` is a real content asset: the 2014 “Towards reusable charts” post links it, so it remains in the sitemap. The Google site-verification file is marked `sitemap: false`.
+- About, Writing, support and privacy are reading surfaces; they intentionally carry no stock photography, so the generic `few-pictures` check is expected there.
+- The paper background is an approved token and will continue to trip generic "cream palette" heuristics.

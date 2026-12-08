@@ -1,0 +1,103 @@
+---
+layout: project
+title: "Toward June: A report card that becomes a plan."
+heading: "A report card that becomes a plan."
+label: "Toward June · 2026"
+description: "Toward June is a TK–12 learning app: every mark kept with the school's explanation, a tutor that plans from the record, and a parent in control."
+lede: "Toward June keeps every mark a school actually gave, with the district's explanation, and gives a parent a tutor that plans from what is still growing. The tutor never reads a mark back to the child; a parent confirms every mark before it is saved."
+role: "Founder, product, engineering, design"
+audience: "Families, TK–12"
+status: "Live at towardjune.com"
+link: "https://towardjune.com"
+link_label: "Visit Toward June"
+external: true
+next_url: "/work/sports-cam-ai/"
+next_name: "Sports Camera AI"
+next_title: "Two phones, one follow video."
+permalink: /work/toward-june/
+body_class: case
+---
+
+<div class="case-band case-band--mint">
+  <div class="container case-gallery case-gallery--june">
+    <figure class="case-figure reveal">
+      <img src="{{ '/public/images/work/tj-report.webp' | relative_url }}" width="1024" height="952" alt="Toward June report card: four mathematics standards marked 2, 3, 2 and 4, with the district meaning of a 2 shown below." loading="lazy" decoding="async">
+      <figcaption>Trimester 1 mathematics, standard by standard. The 2 keeps the district's meaning; nothing is averaged away.</figcaption>
+    </figure>
+    <figure class="case-figure case-figure--tutor reveal">
+      <img src="{{ '/public/images/work/tj-tutor.webp' | relative_url }}" width="988" height="980" alt="Toward June tutoring session: a fraction bar with three of four parts shaded, a question about the top number, and three answer choices." loading="lazy" decoding="async">
+      <figcaption>June works the fraction, not the score.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section class="case-section" aria-labelledby="record-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="record-title">The card is the record.</h2>
+    </div>
+    <div class="case-copy reveal">
+      <p>A report card is not a score. In SFUSD, a 2 is progress toward an end-of-year standard, and the district writes down what that means. Toward June keeps the standard, the mark and the district's own wording together, so a parent can read the card without translating it.</p>
+      <p>It never averages the marks, computes a GPA or ranks a child. A parent reviews each mark and confirms it before the tutor can use it. SFUSD is the deepest adapter; the product is built for a child in TK through grade 12 at any school.</p>
+      <p class="case-note">No averages. No GPA. No rankings.</p>
+    </div>
+  </div>
+</section>
+
+<section class="case-section case-section--pine" aria-label="The product rule">
+  <div class="container case-statement reveal">
+    <blockquote>
+      <p>“The tutor reads the record, and never recites it.”</p>
+    </blockquote>
+    <p class="case-statement__note">The rule the product is built around. The confirmed marks pace the work; they are never read back to the child.</p>
+  </div>
+</section>
+
+<section class="case-section" aria-labelledby="tutor-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="tutor-title">The tutor is the other half.</h2>
+    </div>
+    <div class="case-copy reveal">
+      <p>June is a live voice tutor. It starts with the confirmed marks, the district's descriptions of what each one means, and what earlier sessions covered: the record a teacher would have. It never recites a mark; the marks pace the next question instead of becoming the conversation.</p>
+      <p>A parent gets the transcript and a short recap: what was practiced, what moved, what comes next. The marks stay the parent's; nothing is saved until they confirm it.</p>
+    </div>
+  </div>
+</section>
+
+<section class="case-section case-section--mint" aria-labelledby="game-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="game-title">Hero Quest is the front door.</h2>
+      <p>Hero Quest is the free practice surface. In TK–5 it is a story adventure; in grades 6–12 it is Pathfinder, the same practice with an older frame. A child can meet June there without a report card on the table.</p>
+      <p>The game and the tutor share the same account and the same record behind it. Practice in the game can inform what the tutor plans next, but the parent still confirms what enters the record.</p>
+    </div>
+    <div class="case-gallery case-gallery--two">
+      <figure class="case-figure reveal">
+        <img src="{{ '/public/images/work/hero-quest-reading.webp' | relative_url }}" width="1206" height="2622" alt="Hero Quest on a phone: a garden sign to read, then a question asking where you should walk." loading="lazy" decoding="async">
+        <figcaption>A garden sign to read, then a question about where to walk.</figcaption>
+      </figure>
+      <figure class="case-figure reveal">
+        <img src="{{ '/public/images/work/hero-quest-play.webp' | relative_url }}" width="750" height="1334" alt="Hero Quest: a multiple-choice question, Which two are the same?, with the choices 5, 2 + 3, 8 and 9 − 2." loading="lazy" decoding="async">
+        <figcaption>The same free practice, one question at a time.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" aria-labelledby="build-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="build-title">What it took.</h2>
+      <p>One builder, product through server. The interesting work was keeping the record trustworthy enough that a tutor could plan from it without turning it into a score.</p>
+    </div>
+    <div class="case-copy reveal">
+      <ul class="case-list">
+        <li><strong>The record.</strong> SFUSD PDFs are parsed deterministically; a photographed card falls back to a model. Every result is a draft until a parent confirms it.</li>
+        <li><strong>The tutor.</strong> LiveKit and Gemini Live carry the session; TanStack Start, React and Supabase hold the record.</li>
+        <li><strong>The game.</strong> Hero Quest is the game surface, with the same account and the same record behind it.</li>
+        <li><strong>The guardrail.</strong> The tutor can see a mark but never says it back. That rule is part of the product, not a setting.</li>
+      </ul>
+    </div>
+  </div>
+</section>

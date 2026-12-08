@@ -1,0 +1,26 @@
+<footer class="site-foot">
+  <div class="foot-inner">
+    <a class="foot-mark" href="{{ '/' | relative_url }}" aria-label="zocoi — home">zocoi</a>
+
+    <div class="foot-cols">
+      <p class="foot-tagline">{{ site.tagline }}</p>
+      <nav class="foot-nav" aria-label="Elsewhere">
+        <a href="{{ site.linkedin }}" rel="me">LinkedIn <span aria-hidden="true">↗</span></a>
+        <a href="{{ site.github }}" rel="me">GitHub <span aria-hidden="true">↗</span></a>
+        <a href="{{ '/blog/' | relative_url }}">Writing</a>
+      </nav>
+      <nav class="foot-nav" aria-label="Sports Camera AI">
+        <a href="{{ '/sportscamai/' | relative_url }}">Support</a>
+        <a href="{{ '/sportscamai/privacy/' | relative_url }}">Privacy</a>
+      </nav>
+    </div>
+
+    <div class="foot-base">
+      <p>© {{ site.time | date: '%Y' }} Hung Dao</p>
+      <p>San Francisco</p>
+      <p><a href="{{ '/feed.xml' | relative_url }}">RSS</a></p>
+    </div>
+
+    <p class="foot-credit">Court photograph: <a href="https://wordpress.org/photos/photo/9296797cc2/">“An empty indoor basketball court with polished wooden flooring…”</a> by mdburnette, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>, via WordPress Photo Directory.</p>
+  </div>
+</footer>

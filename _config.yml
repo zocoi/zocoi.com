@@ -3,24 +3,39 @@ permalink:           '/:year/:month/:day/:title'
 future: true
 
 # Setup
-title:               "Zocoi"
+title:               "Hung Dao — zocoi"
 tagline:             "Vietnamese /ʒoʊ kɔɪ/: (informal) Let's watch/read together"
-description:         "Hưng Đào's thoughts on life and tech" # 'Hưng Đào homepage and blog about tech, side projects, thoughts and life updates'
+# Fallback for pages without a description of their own.
+description:         "The writing and work of Hung Dao, an independent builder in San Francisco."
 url:                 https://zocoi.com
+image:               "/public/images/og.png"
+image_alt:           "zocoi — Hung Dao, an independent builder in San Francisco, with Toward June and Sports Camera AI."
 paginate:            10
+paginate_path:       "/blog/page:num/"
 
-include             : ["_pages"]
+include:             ["_pages", "_redirects"]
+exclude:             ["wordpress.2019-01-29.xml", "README.md", "PRODUCT.md", "DESIGN.md", "scripts"]
+
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: "/public/images/og.png"
 
 # About/contact
 author:
   name:              Hung Dao
-  url:               https://zocoi.com/about
-  email:             
+  linkedin:          https://www.linkedin.com/in/hungdao/
+  github:            https://github.com/zocoi
+
+linkedin:            https://www.linkedin.com/in/hungdao/
+github:              https://github.com/zocoi
 
 # Custom vars
-version:             1.0.1
+version:             2.0.0
 
-# Sports Cam AI (pages under /sportscamai/, linked from App Store Connect)
+# Sports Camera AI (pages under /sportscamai/, support/privacy for the App Store submission)
 sportscamai:
   developer:         Hung Dao
   email:             hung.dao@me.com
+  app_store_url:     ""

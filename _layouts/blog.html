@@ -1,0 +1,36 @@
+---
+layout: default
+---
+<div class="container blog-index">
+  <header class="blog-head">
+    <h1>Writing</h1>
+    <p>Essays, notes and fixes from {{ site.posts.size }} posts, 2006 to now. Mostly web engineering, side projects and life.</p>
+  </header>
+
+  <ol class="post-list">
+    {% for post in paginator.posts %}
+      <li>
+        <a href="{{ post.url | relative_url }}">
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%Y" }}</time>
+          <span class="post-list__title">{{ post.title }}</span>
+        </a>
+      </li>
+    {% endfor %}
+  </ol>
+
+  {% if paginator.total_pages > 1 %}
+    <nav class="pager" aria-label="Writing pages">
+      {% if paginator.previous_page %}
+        <a class="pager__newer" href="{{ paginator.previous_page_path | relative_url }}">Newer</a>
+      {% else %}
+        <span class="pager__newer is-off">Newer</span>
+      {% endif %}
+      <span class="pager__count">{{ paginator.page }} / {{ paginator.total_pages }}</span>
+      {% if paginator.next_page %}
+        <a class="pager__older" href="{{ paginator.next_page_path | relative_url }}">Older</a>
+      {% else %}
+        <span class="pager__older is-off">Older</span>
+      {% endif %}
+    </nav>
+  {% endif %}
+</div>

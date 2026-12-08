@@ -1,0 +1,102 @@
+---
+layout: project
+title: "Sports Camera AI: Two phones, one follow video."
+heading: "Two phones, one follow video."
+label: "Sports Camera AI · 2026"
+description: "Sports Camera AI films an indoor game with two iPhones on one tripod: chirps line the halves up, a club-run server joins them into a follow video, and one phone works too."
+lede: "Two iPhones on one tripod film each half of the court. Short chirps line the halves up, a server the club runs joins them into a follow video that pans with the play, and one phone works too."
+role: "Product, engineering, design"
+audience: "Clubs filming indoor games"
+status: "Pre-release"
+link: "/sportscamai/"
+link_label: "Support and privacy"
+external: false
+next_url: "/work/toward-june/"
+next_name: "Toward June"
+next_title: "A report card that becomes a plan."
+permalink: /work/sports-cam-ai/
+body_class: case
+---
+
+<div class="case-band case-band--night">
+  <div class="container case-sport-hero">
+    <figure class="case-figure case-figure--court reveal">
+      <img src="{{ '/public/images/work/court.webp' | relative_url }}" width="1800" height="1350" alt="An empty indoor basketball court with polished wooden flooring, blue bleachers and a scoreboard." loading="lazy" decoding="async">
+      <figcaption>The venue, not an app screen. Two phones on one tripod, one for each half.</figcaption>
+    </figure>
+    <figure class="case-figure case-figure--join reveal">
+      {% include join-diagram.html id="case-join" %}
+      <figcaption>The club's server joins the halves into one follow video.</figcaption>
+    </figure>
+  </div>
+</div>
+
+<section class="case-section" aria-labelledby="problem-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="problem-title">One camera cannot follow the play.</h2>
+    </div>
+    <div class="case-copy reveal">
+      <p>An indoor game moves across the whole court. A single sideline camera can only choose one half; a pan-and-zoom crop guesses. Sports Camera AI puts two iPhones on one tripod, each with a fixed view of one half, and treats the pair as one camera.</p>
+      <p>The phones chirp to find the same instant, so the halves line up without a cable or a cloud. The club's own server joins them into a follow video that pans with the ball. One phone is enough for a small game.</p>
+    </div>
+  </div>
+</section>
+
+<section class="case-section case-section--mint" aria-labelledby="app-title">
+  <div class="container">
+    <div class="case-split">
+      <div class="case-copy reveal">
+        <h2 id="app-title">What the app does.</h2>
+      </div>
+      <div class="case-copy reveal">
+        <p>The app is the capture side. Pair two iPhones by scanning a code, set the tripod, and record. Resolution is 1080p60; exposure, focus and white balance lock so the halves match. Each phone writes one-minute files, so a dead battery costs a minute rather than the game, and uploads continue in the background.</p>
+        <p>There is no account to create and no analytics in the app. The recordings go to the server the club runs; the club keeps them.</p>
+      </div>
+    </div>
+    <div class="case-icon-set reveal">
+      <figure>
+        <img src="{{ '/public/images/work/sportscam-icon-light.webp' | relative_url }}" width="640" height="640" alt="Sports Camera AI app icon, light appearance." loading="lazy" decoding="async">
+        <figcaption>Light</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/public/images/work/sportscam-icon-dark.webp' | relative_url }}" width="640" height="640" alt="Sports Camera AI app icon, dark appearance." loading="lazy" decoding="async">
+        <figcaption>Dark</figcaption>
+      </figure>
+      <figure>
+        <img src="{{ '/public/images/work/sportscam-icon-tinted.webp' | relative_url }}" width="640" height="640" alt="Sports Camera AI app icon, tinted appearance." loading="lazy" decoding="async">
+        <figcaption>Tinted</figcaption>
+      </figure>
+    </div>
+    <p class="case-icon-note reveal">The app icon in its light, dark and tinted appearances.</p>
+  </div>
+</section>
+
+<section class="case-section" aria-labelledby="status-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="status-title">Pre-release.</h2>
+    </div>
+    <div class="case-copy reveal">
+      <p>Sports Camera AI is not on the App Store yet. The app is in the pilot path; support and privacy are live. The court photograph on this page is the venue, not an app screen, and the interface stills will follow when the app is ready. I will not mock one up.</p>
+      <p><a class="text-link" href="{{ '/sportscamai/' | relative_url }}">Support and privacy <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</section>
+
+<section class="case-section" aria-labelledby="sport-build-title">
+  <div class="container case-split">
+    <div class="case-copy reveal">
+      <h2 id="sport-build-title">What it took.</h2>
+      <p>The phone is the camera, the pair is the sync problem, and the club owns the server in between. The work was making those three feel like one recorder.</p>
+    </div>
+    <div class="case-copy reveal">
+      <ul class="case-list">
+        <li><strong>The phone.</strong> Swift and AVFoundation; 1080p60; locked exposure, focus and white balance; one-minute recovery files.</li>
+        <li><strong>The pair.</strong> MultipeerConnectivity and an audio chirp line the two recordings up to the frame.</li>
+        <li><strong>The server.</strong> A small Python service the club runs joins the halves and renders the follow video; one phone works too.</li>
+        <li><strong>The boundary.</strong> No account; no analytics; the club owns the recordings.</li>
+      </ul>
+    </div>
+  </div>
+</section>

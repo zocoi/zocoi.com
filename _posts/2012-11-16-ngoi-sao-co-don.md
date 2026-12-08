@@ -22,12 +22,6 @@ meta:
   _wpas_done_1907398: 1
   publicize_twitter_user: zocoi
   _wpas_done_31552: 1
-author:
-  login: mephis1987
-  email: mephis1987@gmail.com
-  display_name: Hung Dao
-  first_name: ''
-  last_name: ''
 ---
 
 Có một vì sao lạc  

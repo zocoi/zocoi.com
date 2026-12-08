@@ -18,12 +18,6 @@ meta:
   geo_public: 0
   _wpas_skip_1907398: 1
   _wpas_skip_31552: 1
-author:
-  login: mephis1987
-  email: mephis1987@gmail.com
-  display_name: Hung Dao
-  first_name: ''
-  last_name: ''
 ---
 
 > TL;DR: Unlike capturing screenshot, the way CasperJS renders PDF of a page is similar to "Cmd+P" printing out as PDF. It takes consideration of @media print. You can take the advantage to have different look and feel for your PDF by tweaking the CSS.

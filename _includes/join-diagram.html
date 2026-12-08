@@ -1,0 +1,16 @@
+{% assign diagram_id = include.id | default: "join" %}
+<svg viewBox="0 0 640 210" role="img" aria-labelledby="{{ diagram_id }}-title {{ diagram_id }}-desc" preserveAspectRatio="xMidYMid meet">
+  <title id="{{ diagram_id }}-title">Two phones, one follow video</title>
+  <desc id="{{ diagram_id }}-desc">Two phone frames film the left and right halves of a court. Their recordings are joined into one video.</desc>
+  <g fill="none" stroke="currentColor" stroke-width="5">
+    <rect x="20" y="24" width="240" height="120" rx="14"/>
+    <rect x="380" y="24" width="240" height="120" rx="14"/>
+  </g>
+  <path d="M260 84h120" fill="none" stroke="currentColor" stroke-width="5"/>
+  <circle cx="320" cy="84" r="13" fill="currentColor"/>
+  <g fill="currentColor" font-family="Erode, Georgia, serif" font-size="22">
+    <text x="20" y="184">Left half</text>
+    <text x="420" y="184">Right half</text>
+    <text x="225" y="184">One follow video</text>
+  </g>
+</svg>
