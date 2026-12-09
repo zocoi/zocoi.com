@@ -11,7 +11,7 @@ Sports Camera AI films indoor games from the sideline. Mount two iPhones side by
 
 One phone works too: record, watch and export straight from the phone.
 
-Sports Camera AI is pre-release. The App Store link will appear here when the listing is live.
+Sports Camera AI is in the pilot path. The App Store link is not on this page yet.
 
 ## Help
 
