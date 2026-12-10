@@ -50,4 +50,4 @@ If the app starts sending information to us, for example to a hosted rendering s
 
 [{{ site.sportscamai.email }}](mailto:{{ site.sportscamai.email }})
 
-[Back to support](/sportscamai/)
+[Back to support](/sports-camera-ai/)

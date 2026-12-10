@@ -44,7 +44,7 @@ An independent builder in San Francisco who ships products made for pairs — a 
 ## Evidence on Hand
 
 - Toward June is live at towardjune.com with public product screens.
-- Sports Camera AI is live on the App Store, free for iPhone with iOS 17 or later. The listing's privacy policy link points to zocoi.com/sportscamai/privacy/, and /sportscamai/ is the support page.
+- Sports Camera AI is live on the App Store, free for iPhone with iOS 17 or later. The listing's privacy policy link points to zocoi.com/sportscamai/privacy/, and /sports-camera-ai/ is the support page (the old /sportscamai/ redirects there).
 - 99 published posts, 2006–2020, in `_posts`.
 - No testimonials, press quotes or usage numbers are supplied; do not fabricate them.
 

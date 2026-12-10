@@ -34,7 +34,7 @@ github:              https://github.com/zocoi
 # Custom vars
 version:             2.0.0
 
-# Sports Camera AI (support and privacy under /sportscamai/, live on the App Store)
+# Sports Camera AI (live on the App Store; support at /sports-camera-ai/, privacy at /sportscamai/privacy/)
 sportscamai:
   developer:         Hung Dao
   email:             hung.dao@me.com

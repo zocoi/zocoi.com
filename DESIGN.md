@@ -95,7 +95,7 @@ No invented customer quotes, metrics, rankings or press. No "first" or "only" cl
 - Visible focus rings; the dark hero Sports panel, project links, footer and accent contact row switch the ring to paper. The accent row uses a negative offset so the ring stays inside its pine field.
 - Semantic landmarks; the h1 precedes the diptych in source and on screen.
 - Real alt text on product screens and the court; decorative hero images are empty and the panel link carries the name.
-- Both the portfolio and the support/privacy pages use the app's name, Sports Camera AI. The existing `/sportscamai/` support URLs and `/work/sports-cam-ai/` case-study path are kept as stable slugs.
+- Both the portfolio and the support/privacy pages use the app's name, Sports Camera AI. Support lives at `/sports-camera-ai/`, the old `/sportscamai/` redirects there, and the privacy policy keeps `/sportscamai/privacy/` because the App Store listing links to it.
 - No analytics, advertising or tracking scripts; the privacy policy says so.
 
 ## Known constraints

@@ -2,7 +2,7 @@
 layout: page
 title: Sports Camera AI
 subtitle: Support for the two-iPhone camera for indoor games.
-permalink: /sportscamai/
+permalink: /sports-camera-ai/
 description: Support for Sports Camera AI, the two-iPhone camera for indoor games.
 app_store: true
 ---
