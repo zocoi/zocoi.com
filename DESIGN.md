@@ -84,7 +84,7 @@ On hover, keyboard focus or press, the hovered panel grows to 7.6/4.4 (Toward Ju
 ## Imagery
 
 - Toward June: real public product screens captured at 2x from towardjune.com and encoded as lossless WebP — the report card, the tutor whiteboard and the Hero Quest reading flow — plus the Hero Quest play screen in the hero phone.
-- Sports Camera AI: no app stills were supplied. The page uses the real indoor-court photograph (CC0, credited in the footer) and a drawn two-phone join diagram. The court is not presented as an app screen.
+- Sports Camera AI: the app icon (light, dark, tinted) appears in the home hero panel, the work index, the case page and the support page header. No app stills were supplied. The page uses the real indoor-court photograph (CC0, credited in the footer) and a drawn two-phone join diagram. The court is not presented as an app screen.
 - Social card: `public/images/og.png`, a 1200×630 diptych drawn from the real report card and court photo.
 
 No invented customer quotes, metrics, rankings or press. No "first" or "only" claims.

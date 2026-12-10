@@ -264,6 +264,19 @@ ol {
   gap: 6px;
 }
 
+/* Keep the two hero captions on one line; the icon sits beside the name. */
+.panel-head {
+  display: flex;
+  align-items: center;
+  gap: clamp(10px, 1.2vw, 14px);
+}
+
+.panel-icon {
+  width: clamp(32px, 3.4vw, 40px);
+  height: auto;
+  flex: none;
+}
+
 .panel-name {
   font-size: clamp(1.25rem, 1.8vw, 1.5rem);
   font-weight: 500;
@@ -951,6 +964,33 @@ body.work .site-foot {
   line-height: 1.35;
 }
 
+/* The app icon sits beside the title on a support page. */
+.page-head--app {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: clamp(16px, 2.4vw, 28px);
+  align-items: center;
+}
+
+/* Beats `.prose img`, which would otherwise stretch the icon to the column. */
+.page-head .page-icon {
+  width: clamp(64px, 8vw, 96px);
+  height: auto;
+  margin: 0;
+}
+
+@media (max-width: 480px) {
+  .page-head--app {
+    gap: 14px;
+    align-items: start;
+  }
+
+  .page-head .page-icon {
+    width: 56px;
+    margin-top: 2px;
+  }
+}
+
 /* Lead sentence of a page, such as /about/. */
 .about-statement {
   max-width: 34ch;
@@ -1350,6 +1390,12 @@ body.work .site-foot {
 
   .panel--sport {
     align-items: flex-start;
+  }
+
+  .panel--sport .panel-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
   }
 
   .hero-pair:has(.panel--june:hover),

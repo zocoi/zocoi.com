@@ -2,9 +2,14 @@
 layout: default
 ---
 <article class="container prose page">
-  <header class="page-head">
-    <h1>{{ page.title }}</h1>
-    {% if page.subtitle %}<p class="page-subtitle">{{ page.subtitle }}</p>{% endif %}
+  <header class="page-head{% if page.app_store %} page-head--app{% endif %}">
+    {% if page.app_store %}
+      <img class="page-icon" src="{{ '/public/images/work/sportscam-icon-light.webp' | relative_url }}" width="640" height="640" alt="" decoding="async">
+    {% endif %}
+    <div class="page-head__text">
+      <h1>{{ page.title }}</h1>
+      {% if page.subtitle %}<p class="page-subtitle">{{ page.subtitle }}</p>{% endif %}
+    </div>
   </header>
   {% assign store = site.sportscamai.app_store_url | strip %}
   {% if page.app_store and store != "" %}
