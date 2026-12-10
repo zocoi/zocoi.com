@@ -100,14 +100,16 @@ layout: default
         <dl class="facts reveal">
           <div><dt>Role</dt><dd>Product, engineering, design</dd></div>
           <div><dt>Runs on</dt><dd>iPhone, and a server your club owns</dd></div>
-          <div><dt>Status</dt><dd>Pilot</dd></div>
+          <div><dt>Status</dt><dd>Live</dd></div>
         </dl>
         <div class="project-actions reveal">
           <a class="button" href="{{ '/work/sports-cam-ai/' | relative_url }}">Read the Sports Camera AI project</a>
-          {% if store != "" %}
-            <a class="text-link" href="{{ store }}" target="_blank" rel="noopener">Download on the App Store</a>
-          {% endif %}
-          <a class="text-link" href="{{ '/sportscamai/' | relative_url }}">Support and privacy</a>
+          <span class="project-links">
+            {% if store != "" %}
+              <a class="text-link" href="{{ store }}" target="_blank" rel="noopener">Download on the App Store <span aria-hidden="true">↗</span></a>
+            {% endif %}
+            <a class="text-link" href="{{ '/sportscamai/' | relative_url }}">Support</a>
+          </span>
         </div>
       </div>
     </div>

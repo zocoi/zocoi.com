@@ -4,14 +4,14 @@ title: Sports Camera AI
 subtitle: Support for the two-iPhone camera for indoor games.
 permalink: /sportscamai/
 description: Support for Sports Camera AI, the two-iPhone camera for indoor games.
-app_cta: true
+app_store: true
 ---
 
 Sports Camera AI films indoor games from the sideline. Mount two iPhones side by side on one tripod, pair them by scanning a code, and press record on one. Each phone films its half of the court. Short chirps from the phones line the two videos up, and your team's server joins the halves into a follow video that pans with the play.
 
 One phone works too: record, watch and export straight from the phone.
 
-Sports Camera AI is in the pilot path. The App Store link is not on this page yet.
+Sports Camera AI is free for iPhone with iOS 17 or later.
 
 ## Help
 

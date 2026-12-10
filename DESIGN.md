@@ -13,7 +13,7 @@ The visual world is **Two Up**: warm paper, near-black ink, deep pine, one serif
 - **Home** (`/`, `_layouts/home.html`): Experience. The work leads; the interface recedes.
 - **Writing index** (`/blog/`): Read. A masthead with a plain explanation and a dated list.
 - **About** (`/about`): Read. A measured column, not a marketing page.
-- **Sports Camera AI support and privacy**: Read. Searchable answers and a complete policy; the support surface for the app's App Store submission.
+- **Sports Camera AI support and privacy**: Read. Answers to the common problems and a complete policy; the support surface for the live app.
 - **Posts** (`/:year/:month/:day/:title`): Read. A 68ch column, retinted code, previous/next.
 - **Legacy pages**: reachable, `noindex`, `sitemap: false`, out of navigation.
 
@@ -84,7 +84,7 @@ On hover, keyboard focus or press, the hovered panel grows to 7.6/4.4 (Toward Ju
 ## Imagery
 
 - Toward June: real public product screens captured at 2x from towardjune.com and encoded as lossless WebP — the report card, the tutor whiteboard and the Hero Quest reading flow — plus the Hero Quest play screen in the hero phone.
-- Sports Camera AI: the app is pre-release and no app stills were available. The page uses the real indoor-court photograph (CC0, credited in the footer) and a drawn two-phone join diagram. The court is not presented as an app screen.
+- Sports Camera AI: no app stills were supplied. The page uses the real indoor-court photograph (CC0, credited in the footer) and a drawn two-phone join diagram. The court is not presented as an app screen.
 - Social card: `public/images/og.png`, a 1200×630 diptych drawn from the real report card and court photo.
 
 No invented customer quotes, metrics, rankings or press. No "first" or "only" claims.
@@ -100,8 +100,8 @@ No invented customer quotes, metrics, rankings or press. No "first" or "only" cl
 
 ## Known constraints
 
-- The app is pre-release; `sportscamai.app_store_url` is empty and no listing exists yet. The home chapter falls back to a support button; the support page shows the App Store button only when the URL exists.
-- Sports Camera AI is pre-release; app stills are pending and the court photo and diagram are the honest stand-in.
+- `sportscamai.app_store_url` holds the live US listing. The home chapter, the Support page and the case page read it, and show no store link when it is empty.
+- App stills are pending; the court photo and diagram are the honest stand-in.
 - No video exists for the page; the slow court drift is the moving picture.
 - The `_redirects` rules for the old `/page2`–`/page10` URLs are explicit and correct for Netlify, but they cannot be exercised locally; a Netlify preview test is still required.
 - `assets/d3.unconf.pdf` is a real content asset: the 2014 “Towards reusable charts” post links it, so it remains in the sitemap. The Google site-verification file is marked `sitemap: false`.

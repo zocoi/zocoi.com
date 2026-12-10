@@ -98,7 +98,7 @@ a {
 .pager a:hover,
 .post-nav a:hover,
 .post-back a:hover,
-.prose a:hover {
+.prose a:not(.button):hover {
   color: var(--pine-2);
 }
 
@@ -535,6 +535,14 @@ ol {
   margin-top: 32px;
 }
 
+/* Secondary links travel together, so the primary button keeps its own line. */
+.project-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 26px;
+}
+
 .text-link {
   color: var(--pine);
   font-size: 1rem;
@@ -957,7 +965,7 @@ body.work .site-foot {
   font-size: 0.95rem;
 }
 
-.page-cta {
+.prose .page-cta {
   margin-top: 24px;
 }
 
@@ -990,7 +998,7 @@ body.work .site-foot {
   margin-top: 0.35em;
 }
 
-.prose a {
+.prose a:not(.button) {
   color: var(--pine);
 }
 

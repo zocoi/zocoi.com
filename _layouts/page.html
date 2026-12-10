@@ -6,8 +6,9 @@ layout: default
     <h1>{{ page.title }}</h1>
     {% if page.subtitle %}<p class="page-subtitle">{{ page.subtitle }}</p>{% endif %}
   </header>
-  {% if page.app_cta and site.sportscamai.app_store_url != "" %}
-    <p class="page-cta"><a class="button" href="{{ site.sportscamai.app_store_url }}">Download on the App Store</a></p>
+  {% assign store = site.sportscamai.app_store_url | strip %}
+  {% if page.app_store and store != "" %}
+    <p class="page-cta"><a class="button" href="{{ store }}" target="_blank" rel="noopener">Download on the App Store <span aria-hidden="true">↗</span></a></p>
   {% endif %}
   {{ content }}
 </article>

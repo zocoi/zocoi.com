@@ -29,10 +29,10 @@ An independent builder in San Francisco who ships products made for pairs — a 
 
 - Static site: no accounts, no database, no server-side application.
 - Every existing post URL must keep working; the archive stays available.
-- The Sports Camera AI support and privacy pages must stay live for the app's App Store submission.
+- The Sports Camera AI support and privacy pages must stay live; the App Store listing links to the privacy policy.
 - Contact happens through LinkedIn; the Sports Camera AI support address is public.
 - No ads and no third-party analytics.
-- App Store URL is a config value until the exact listing is supplied.
+- The App Store URL is a config value, `sportscamai.app_store_url`, and points to the live listing.
 
 ## Brand Commitments
 
@@ -44,7 +44,7 @@ An independent builder in San Francisco who ships products made for pairs — a 
 ## Evidence on Hand
 
 - Toward June is live at towardjune.com with public product screens.
-- Sports Camera AI is pre-release; the support and privacy pages are live on zocoi.com for the App Store submission.
+- Sports Camera AI is live on the App Store, free for iPhone with iOS 17 or later. The listing's privacy policy link points to zocoi.com/sportscamai/privacy/, and /sportscamai/ is the support page.
 - 99 published posts, 2006–2020, in `_posts`.
 - No testimonials, press quotes or usage numbers are supplied; do not fabricate them.
 
