@@ -5,12 +5,9 @@ layout: default
 {% assign store = site.sportscamai.app_store_url | strip %}
 
 <section class="hero" aria-labelledby="hero-title">
-  <div class="container hero-title">
+  <div class="container hero-mast">
     <h1 id="hero-title">{{ page.title }}</h1>
-  </div>
-
-  <div class="container">
-    <div class="hero-row">
+    <div class="hero-intro">
       <p>I'm Hung Dao, an independent builder in San Francisco. Toward June helps a parent and child work through the school year; Sports Camera AI films a game with two iPhones.</p>
       <a class="button" href="{{ '/work/' | relative_url }}">See the work</a>
     </div>
@@ -49,7 +46,7 @@ layout: default
   </div>
 
   <article id="toward-june" class="project project--june" aria-labelledby="tj-title">
-    <div class="container project-inner">
+    <div class="container project-inner project-inner--june">
       <div class="project-copy">
         <h3 id="tj-title" class="reveal">A report card that becomes a plan.</h3>
         <p class="project-byline reveal">Toward June · 2026</p>
@@ -74,11 +71,6 @@ layout: default
         <figure class="shot shot--tutor reveal">
           <span class="screen">
             <img src="{{ '/public/images/work/tj-tutor.webp' | relative_url }}" width="988" height="980" alt="Toward June tutoring session: a fraction bar with three of four parts shaded, a question about the top number, and three answer choices." loading="lazy" decoding="async">
-          </span>
-        </figure>
-        <figure class="shot shot--reading reveal">
-          <span class="screen screen--phone">
-            <img src="{{ '/public/images/work/hero-quest-reading.webp' | relative_url }}" width="1206" height="2622" alt="Hero Quest on a phone: a garden sign to read, then a question asking where you should walk." loading="lazy" decoding="async">
           </span>
         </figure>
       </div>
@@ -138,7 +130,7 @@ layout: default
 </section>
 
 <section id="writing" class="writing" aria-labelledby="writing-title">
-  <div class="writing-inner reveal">
+  <div class="container writing-inner reveal">
     <h2 id="writing-title">Writing</h2>
     <a class="writing-link" href="{{ '/blog/' | relative_url }}">
       <span>{{ site.posts.size }} posts since 2006.</span>

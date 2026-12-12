@@ -66,7 +66,7 @@ const html = `<!doctype html>
     font-weight: 500;
     line-height: 1.02;
     letter-spacing: -0.035em;
-    max-width: 14ch;
+    max-width: 16ch;
   }
   .foot {
     display: flex;
@@ -93,9 +93,9 @@ const html = `<!doctype html>
   .panel--june { background: #e3efe7; }
   .panel--june img {
     position: absolute;
-    top: 12px;
-    right: -34px;
-    width: 336px;
+    top: 16px;
+    right: 0;
+    width: 320px;
     height: auto;
     border-radius: 3px;
     box-shadow: 0 18px 40px rgb(17 21 19 / 0.14);
@@ -132,7 +132,7 @@ const html = `<!doctype html>
 <body>
   <section class="left">
     <div class="mark">zocoi</div>
-    <h1>I build technology solution for a living.</h1>
+    <h1>I build technology solutions for a living.</h1>
     <div class="foot">
       <p class="who">Independent builder in San Francisco.</p>
       <div class="products"><span>Toward June</span><span>Sports Camera AI</span></div>

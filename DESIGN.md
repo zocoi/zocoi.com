@@ -40,24 +40,25 @@ Square corners throughout. No `box-shadow`, no gradient, no decorative rule. Bor
 
 One family: **Erode**, self-hosted from `public/fonts/` in weights 400, 400 italic and 500. Fallback is Georgia.
 
-- Display: `clamp(2.15rem, 8.2vw, 6.6rem)` for the home h1, leading 0.9, tracking -0.04em.
-- Chapter heading: `clamp(1.95rem, 3.2vw, 3.5rem)`, leading 0.98.
+- Display: `clamp(2.35rem, 6.4vw, 5.9rem)` for the home h1, leading 0.92, tracking -0.042em. The size is set so the claim holds two lines beside the masthead's right column above 1100px.
+- Chapter heading: `clamp(1.95rem, 3.05vw, 2.75rem)`, leading 0.98.
 - Lead: 17–20px, 1.45–1.5.
-- Body: 17px, 1.55.
+- Body: 17–19px, 1.55.
 - Small: 15–16px; nothing meant to be read goes below 14px.
-- Footer mark: `clamp(6.2rem, 34vw, 31rem)`, leading 0.72, tracking -0.075em.
+- Footer mark: 57.8% of the footer measure (`57.8cqw`), leading 0.72, tracking -0.075em, pulled 0.039em left by the z's side bearing. The mark is a field: its letters fill the measure at every width, from margin to margin.
 
 Headings are sentence case, weighted 500. No all-caps labels, no letterspaced micro-type, no monospace except literal code.
 
 ## Layout
 
 - Content width: `min(100% - 2 * --pad, 1440px)`, `--pad: clamp(20px, 4vw, 56px)`.
-- All page content, the hero panel captions and the footer mark share that one pair of margins.
-- Home: h1 and supporting action first; full-bleed 7/5 diptych below; Work; two chapters; About; Writing; full-bleed contact rows; footer. The sections live in `_layouts/home.html` by design; `index.html` supplies only the page metadata.
-- Toward June chapter: 5/7 copy and media on mint, with the report card spanning two rows and the tutor/reading screens stacked beside it.
+- All page text, the contact rows and the footer mark share that one pair of margins. The hero diptych is full-bleed, so its captions sit on the field's own `--pad` margin, not the page margin.
+- Home: a 7/5 masthead, then the full-bleed 7/5 diptych, Work, two chapters, About, Writing, full-bleed contact rows, footer. The sections live in `_layouts/home.html` by design; `index.html` supplies only the page metadata.
+- Masthead: the claim in the 7 column, the plain facts and the one action in the 5 column; both blocks end on the same line. The right column takes the same 5 of 12 columns as the Sports panel below it, so the page opens as one pair above a second pair.
+- Toward June chapter: 4/8 copy and screens on mint. The report card and the tutor screen share a bottom edge, so the smaller tutor sits lower in the field; the chapter is a composition, not a repeat of the Sports chapter. The Hero Quest reading screen stays on the case page; the hero phone already shows the product.
 - Sports Camera AI chapter: 7/5 media and copy on night, with the court photograph and a two-phone join diagram.
-- About: 4/8, statement and facts left, copy and links right.
-- Writing: 4/8 line, not a card grid.
+- About: 4/8, label and facts left; the right column is a pair of text columns — the statement and its context — with the links under both.
+- Writing: 4/8 line, not a card grid. The label sits on the baseline of the count.
 - Contact: full-bleed rows alternating pine, paper and mint; text inset to the page margin.
 - Reading surfaces: 68ch measure; the Writing index uses a 7/5 masthead and a two-column date/title list; support pages use a measured column with a plain subtitle.
 
@@ -68,7 +69,9 @@ Two project panels, one frame:
 - Left: mint field, the Toward June report card at full crop, the Hero Quest phone, and the product caption.
 - Right: night field, the indoor-court photograph under a neutral scrim, and the Sports Camera AI caption.
 
-On hover, keyboard focus or press, the hovered panel grows to 7.6/4.4 (Toward June) or 6.4/5.6 (Sports). The report and phone move subtly. With JavaScript off, both panels are visible and linked; nothing is hidden. On narrow screens the panels stay side by side as a pair of postcards, with only the product names visible.
+The masthead above it is the same 7/5 pair: the claim on the left, the plain facts and the one action on the right, both blocks ending on the same line.
+
+On hover, keyboard focus or press, the hovered panel grows to 7.6/4.4 (Toward June) or 6.4/5.6 (Sports). The report and phone move subtly. With JavaScript off, both panels are visible and linked; nothing is hidden. Below 980px the Hero Quest phone leaves the panel, where the column is too narrow for both. On narrow screens the panels stay side by side as a pair of postcards, with only the product names visible; below 380px the header nav takes its own row rather than leaving one link orphaned.
 
 ## Motion
 
@@ -83,7 +86,7 @@ On hover, keyboard focus or press, the hovered panel grows to 7.6/4.4 (Toward Ju
 
 ## Imagery
 
-- Toward June: real public product screens captured at 2x from towardjune.com and encoded as lossless WebP — the report card, the tutor whiteboard and the Hero Quest reading flow — plus the Hero Quest play screen in the hero phone.
+- Toward June: real public product screens captured at 2x from towardjune.com and encoded as lossless WebP — the report card, the tutor whiteboard and the Hero Quest reading flow — plus the Hero Quest play screen in the hero phone. The home chapter shows the report card and the tutor; the reading flow lives on the case page.
 - Sports Camera AI: the app icon (light, dark, tinted) appears in the home hero panel, the work index, the case page and the support page header. No app stills were supplied. The page uses the real indoor-court photograph (CC0, credited in the footer) and a drawn two-phone join diagram. The court is not presented as an app screen.
 - Social card: `public/images/og.png`, a 1200×630 card built from the real report card and court photo, with the app icon beside the Sports Camera AI name. `scripts/make-og-card.mjs` rebuilds it.
 
