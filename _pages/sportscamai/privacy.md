@@ -5,7 +5,7 @@ permalink: /sportscamai/privacy/
 description: What the Sports Camera AI app does with your information.
 ---
 
-Last updated: 6 December 2026
+Last updated: 17 December 2026
 
 Sports Camera AI is made by {{ site.sportscamai.developer }} ("we"). This policy explains what the app does with your information.
 
@@ -17,34 +17,51 @@ Recordings of games may show players, including children. Get the permission you
 
 ## What leaves your phone
 
-Nothing leaves your phone unless you choose to send it:
+You can record, watch and export without an account, and then nothing leaves your phone unless you export it.
 
 - **Export.** When you tap Export, the video goes wherever you choose in the iOS share sheet, such as Photos, Files or a message.
-- **Your server.** When you tap "Send to server", the recording (video, sound and the recording's technical details) is uploaded to the server address you typed in under Games > Server. That server is run by you or your club, not by us. Its owner decides how long it keeps recordings and who can see them.
+- **Upload.** If you sign in and tap "Send to server", the recording (video, sound and the recording's technical details, such as the phone model and timing data) is uploaded to our servers. There the two phones' videos are joined into one follow video, which you can watch in the app and on the web.
 - **The other phone.** When two phones are paired, they exchange control messages over your local network or a direct wireless link: start, stop, readiness, phone model, iOS version, battery level, how warm the phone is, and free space. No video or sound is sent between the phones.
 
 ## What we collect
 
-We collect nothing. The app has no account, no analytics, no advertising, no tracking and no crash reporting service, and it does not send any information to us.
+Only if you create an account:
 
-This policy covers the app only. zocoi.com, including this page, has no analytics, advertising or tracking scripts, and sets no cookies.
+- **Your email address and name**, to sign you in and to label your team. If you sign in with Google or Apple, we receive your email address and name from them, and not your password. If you choose a password, it is stored only in a scrambled form that we cannot read.
+- **The recordings you upload** and the videos made from them, with the time they were made.
+
+We use this to run the service and for nothing else. There is no advertising, no tracking across apps or websites, no analytics and no crash reporting service. We do not sell or share your information.
+
+Accounts, recordings and videos are stored with Supabase, the hosting company we use, on our behalf. The servers are in the United States.
+
+Only you, and people you add to your team, can see your team's games.
+
+zocoi.com, including this page, has no analytics, advertising or tracking scripts, and sets no cookies.
+
+## How long we keep it
+
+Until you delete it. Nothing is deleted automatically.
 
 ## Permissions
 
 - **Camera:** to film the court.
 - **Microphone:** to record sound, which also lines up the two phones in time.
-- **Local network:** to find the second phone and your server.
+- **Local network:** to find the second phone.
 - **Photos (add only):** to save a video you export to your photo library. The app cannot read your photos.
 
 You can turn any of these off in the iPhone's Settings app.
 
 ## Deleting your data
 
-Delete a recording in the app under Recordings, or delete the app to remove every recording. Videos you exported, and recordings on your server, are not removed by the app. Delete those where they are kept. Games deleted in the app's Games screen are removed from your server.
+- **A recording on the phone:** delete it in the app under Recordings, or delete the app to remove every recording on the phone.
+- **A game on our servers:** delete it in the app's Games screen or on the web. This removes the uploaded recordings and the finished video.
+- **Your account:** in the app under Games > Account, or on the web under Account, choose "Delete account". This removes your account, your teams, and every recording and video they hold. It cannot be undone.
+
+Videos you exported are not removed by the app. Delete those where they are kept.
 
 ## Changes
 
-If the app starts sending information to us, for example to a hosted rendering service, we will update this policy before that version is released and say what is sent and why.
+We will update this policy before releasing a version that changes what is collected or how it is used.
 
 ## Contact
 
