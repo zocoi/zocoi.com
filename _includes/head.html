@@ -1,7 +1,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#F4F1EA">
+  <meta name="theme-color" content="{% if page.body_class == 'home' or page.body_class == 'work' or page.body_class == 'case' %}#0b100e{% else %}#f4f1ea{% endif %}">
   {% seo %}
   <meta property="og:image:alt" content="{{ site.image_alt }}">
   <meta name="twitter:image:alt" content="{{ site.image_alt }}">
@@ -9,6 +9,7 @@
 
   <link rel="stylesheet" href="{{ '/public/css/site.css' | relative_url }}">
   <link rel="stylesheet" href="{{ '/public/css/syntax.css' | relative_url }}">
+  <link rel="preload" href="{{ '/public/fonts/archivo-var.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ '/public/fonts/erode-400.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="{{ '/public/fonts/erode-500.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 

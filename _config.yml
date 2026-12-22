@@ -4,7 +4,7 @@ future: true
 
 # Setup
 title:               "Hung Dao — zocoi"
-tagline:             "Vietnamese /ʒoʊ kɔɪ/: (informal) Let's watch/read together"
+tagline:             "Vietnamese /ʒoʊ kɔɪ/: (informal) Let’s watch/read together"
 # Fallback for pages without a description of their own.
 description:         "The writing and work of Hung Dao, an independent builder in San Francisco."
 url:                 https://zocoi.com

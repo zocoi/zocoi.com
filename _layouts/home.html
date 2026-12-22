@@ -6,9 +6,9 @@ layout: default
 
 <section class="hero" aria-labelledby="hero-title">
   <div class="container hero-mast">
-    <h1 id="hero-title">{{ page.title }}</h1>
+    <h1 id="hero-title">{{ page.title | replace: "solutions", "<br>solutions" | replace: "for a living.", "<em>for a living.</em>" }}</h1>
     <div class="hero-intro">
-      <p>I'm Hung Dao, an independent builder in San Francisco. Toward June helps a parent and child work through the school year; Sports Camera AI films a game with two iPhones.</p>
+      <p>I’m Hung Dao, an independent builder in San Francisco. Toward June helps a parent and child work through the school year; Sports Camera AI films a game with two iPhones.</p>
       <a class="button" href="{{ '/work/' | relative_url }}">See the work</a>
     </div>
   </div>
@@ -50,7 +50,7 @@ layout: default
       <div class="project-copy">
         <h3 id="tj-title" class="reveal">A report card that becomes a plan.</h3>
         <p class="project-byline reveal">Toward June · 2026</p>
-        <p class="project-lede reveal">Every SFUSD mark, kept with the district's own explanation, then a tutor that plans from what is still growing and never reads a mark back to your child. A parent confirms each mark before anything is saved.</p>
+        <p class="project-lede reveal">Every SFUSD mark, kept with the district’s own explanation, then a tutor that plans from what is still growing and never reads a mark back to your child. A parent confirms each mark before anything is saved.</p>
         <dl class="facts reveal">
           <div><dt>Role</dt><dd>Founder, product, engineering, design</dd></div>
           <div><dt>For</dt><dd>Families, TK–12</dd></div>
@@ -134,7 +134,7 @@ layout: default
     <h2 id="writing-title">Writing</h2>
     <a class="writing-link" href="{{ '/blog/' | relative_url }}">
       <span>{{ site.posts.size }} posts since 2006.</span>
-      <span class="writing-link__cta">Read the archive <span aria-hidden="true">→</span></span>
+      <span class="writing-link__cta">Read the archive</span>
     </a>
   </div>
 </section>

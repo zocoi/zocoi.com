@@ -25,7 +25,7 @@ layout: default
             {% if page.link %}
               <a class="{% if store_live %}text-link{% else %}button{% endif %}" href="{% if page.external %}{{ page.link }}{% else %}{{ page.link | relative_url }}{% endif %}"{% if page.external %} target="_blank" rel="noopener"{% endif %}>{{ page.link_label }}{% if page.external %} <span aria-hidden="true">↗</span>{% endif %}</a>
             {% endif %}
-            <a class="text-link" href="{{ '/work/' | relative_url }}">All work <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="{{ '/work/' | relative_url }}">All work</a>
           </span>
         </div>
       </div>
@@ -39,7 +39,7 @@ layout: default
       <a href="{{ page.next_url | relative_url }}">
         <span class="case-next__label">Next project</span>
         <strong>{{ page.next_name }}</strong>
-        <span class="case-next__title">{{ page.next_title }} <span aria-hidden="true">→</span></span>
+        <span class="case-next__title">{{ page.next_title }}</span>
       </a>
     </div>
   </nav>

@@ -37,7 +37,7 @@ An independent builder in San Francisco who ships products made for pairs — a 
 ## Brand Commitments
 
 - The name **zocoi** (Vietnamese, informal: “let's watch/read together”).
-- Two Up: warm paper, near-black ink, deep pine; two fields, two screens, one frame.
+- Double Feature: a night stage, two lit screens (mint and court), warm paper for reading, amber light; two products, two screens, one frame.
 - Real product screens over invented mockups; no invented metrics, quotes, customers or rankings.
 - Voice: plain, specific, quietly confident; no hype.
 
