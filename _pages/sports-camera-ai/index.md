@@ -7,7 +7,7 @@ description: Support for Sports Camera AI, the two-iPhone camera for indoor game
 app_store: true
 ---
 
-Sports Camera AI films indoor games from the sideline. Mount two iPhones side by side on one tripod, pair them by scanning a code, and press record on one. Each phone films its half of the court. Short chirps from the phones line the two videos up, and your team's server joins the halves into a follow video that pans with the play.
+Sports Camera AI films indoor games from the sideline. Mount two iPhones side by side on one tripod, pair them by scanning a code, and press record on one. Each phone films its half of the court. Short chirps from the phones line the two videos up, and your team’s server joins the halves into a follow video that pans with the play.
 
 One phone works too: record, watch and export straight from the phone.
 
