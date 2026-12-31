@@ -933,7 +933,7 @@ body.product > .site-head :focus-visible {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0 24px;
+  gap: 4px 24px;
 }
 
 .project-links .text-link {
@@ -2114,7 +2114,8 @@ body.work .site-foot {
   }
 }
 
-.case-figure {
+.case-figure,
+.sp-shot {
   margin: 0;
 }
 
@@ -2128,7 +2129,8 @@ body.work .site-foot {
   background: var(--screen);
 }
 
-.case-figure figcaption {
+.case-figure figcaption,
+.sp-shot figcaption {
   max-width: 46ch;
   margin-top: 12px;
   color: var(--ink-2);
@@ -2777,12 +2779,10 @@ body.work .site-foot {
 
 body.product {
   background: var(--night);
-  color: var(--night-ink);
 }
 
 .sp-hero {
   padding-block: clamp(24px, 3vw, 44px) clamp(56px, 7vw, 100px);
-  background: var(--night);
   color: var(--night-ink);
 }
 
@@ -2867,11 +2867,18 @@ body.product {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 0 24px;
+  gap: 4px 24px;
 }
 
 .sp-links .text-link {
   margin-block: 0;
+  color: var(--night-ink);
+  text-decoration-color: var(--amber);
+}
+
+.sp-links .text-link:hover,
+.sp-links .text-link:active {
+  color: var(--amber);
 }
 
 .sp-facts {
@@ -2883,60 +2890,30 @@ body.product {
   color: var(--night-mute);
 }
 
-.sp-facts dd {
-  color: var(--night-ink);
-}
-
 /* Screens */
-
-.sp-shot {
-  margin: 0;
-}
-
-.sp-shot img {
-  display: block;
-  width: 100%;
-  height: auto;
-}
 
 .sp-shot figcaption {
   max-width: 34ch;
-  margin-top: 12px;
-  color: var(--ink-2);
-  font-family: var(--serif);
-  font-size: 0.94rem;
-  font-style: italic;
-  line-height: 1.4;
 }
 
 .sp-hero .sp-shot figcaption,
-.sp-section--night .sp-shot figcaption {
+.case-section--night .sp-shot figcaption {
   color: var(--night-mute);
 }
 
 /* Hero strip: tall phone, wide camera view, tall phone. */
 .sp-strip {
   display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1fr);
   gap: clamp(12px, 2.4vw, 40px);
   align-items: center;
-  margin-top: clamp(40px, 5vw, 72px);
-}
-
-.sp-strip--hero {
-  grid-template-columns: minmax(0, 1fr) minmax(0, 2.2fr) minmax(0, 1fr);
   max-width: 1200px;
-  margin-inline: auto;
+  margin: clamp(40px, 5vw, 72px) auto 0;
 }
 
 /* Sections */
 
-.sp-section {
-  padding-block: clamp(60px, 8vw, 116px);
-  background: var(--paper);
-  color: var(--ink);
-}
-
-.sp-section--night {
+.case-section--night {
   background: var(--night);
   color: var(--night-ink);
 }
@@ -2949,20 +2926,20 @@ body.product {
   font-weight: 650;
 }
 
-.sp-section--night .sp-kicker {
+.case-section--night .sp-kicker {
   color: var(--amber);
 }
 
-.sp-split--flip {
+.sp-flip {
   grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
   grid-template-areas: "media copy";
 }
 
-.sp-split--flip > .sp-copy {
+.sp-flip > .sp-copy {
   grid-area: copy;
 }
 
-.sp-split--flip > .sp-shot {
+.sp-flip > .sp-shot {
   grid-area: media;
 }
 
@@ -2970,7 +2947,7 @@ body.product {
   margin-top: 24px;
 }
 
-.sp-section--night .case-copy p {
+.case-section--night .case-copy p {
   color: var(--night-mute);
 }
 
@@ -3009,32 +2986,25 @@ body.product {
 
 /* Paired screens: a tall phone beside a wide camera view. */
 .sp-media {
-  margin-top: clamp(32px, 4vw, 56px);
-}
-
-.sp-media--mixed {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.75fr);
   gap: clamp(14px, 1.8vw, 24px);
   align-items: center;
 }
 
-.sp-media--mixed.sp-media--wide-first {
-  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
+.case-section > .sp-media {
+  margin-top: clamp(32px, 4vw, 56px);
 }
 
-.sp-split > .sp-media {
-  margin-top: 0;
+.sp-media--wide-first {
+  grid-template-columns: minmax(0, 1.75fr) minmax(0, 1fr);
 }
 
 /* Four-up screen row. */
 .sp-grid {
   display: grid;
-  gap: clamp(14px, 2vw, 28px);
-}
-
-.sp-grid--four {
   grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(14px, 2vw, 28px);
   margin-top: clamp(36px, 4.4vw, 60px);
 }
 
@@ -3140,9 +3110,6 @@ body.product {
 
 .sp-get__fine {
   margin-top: clamp(36px, 5vw, 64px);
-}
-
-.sp-get__fine p {
   padding-top: 20px;
   border-top: 1px solid rgba(243, 239, 229, 0.18);
   color: var(--night-mute);
@@ -3152,25 +3119,9 @@ body.product {
   line-height: 1.45;
 }
 
-/* Links and focus on night and amber fields. */
-.sp-hero .text-link,
-.sp-section--night .text-link,
-.sp-get .text-link {
-  color: var(--night-ink);
-  text-decoration-color: var(--amber);
-}
-
-.sp-hero .text-link:hover,
-.sp-hero .text-link:active,
-.sp-section--night .text-link:hover,
-.sp-section--night .text-link:active,
-.sp-get .text-link:hover,
-.sp-get .text-link:active {
-  color: var(--amber);
-}
-
+/* Focus on night fields. Buttons keep a night ring on their amber fill. */
 .sp-hero :focus-visible,
-.sp-section--night :focus-visible,
+.case-section--night :focus-visible,
 .sp-get :focus-visible {
   outline-color: var(--amber);
 }
@@ -3186,18 +3137,18 @@ body.product {
     gap: 24px;
   }
 
-  .sp-split--flip {
+  .sp-flip {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: none;
     gap: 28px;
   }
 
-  .sp-split--flip > .sp-copy,
-  .sp-split--flip > .sp-shot {
+  .sp-flip > .sp-copy,
+  .sp-flip > .sp-shot {
     grid-area: auto;
   }
 
-  .sp-grid--four {
+  .sp-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 28px 20px;
   }
@@ -3213,17 +3164,16 @@ body.product {
 }
 
 @media (max-width: 760px) {
-  .sp-media--mixed,
-  .sp-media--mixed.sp-media--wide-first {
+  .sp-media {
     grid-template-columns: minmax(0, 1fr);
     gap: 28px;
   }
 
-  .sp-media--mixed .sp-shot--tall {
+  .sp-media .sp-shot--tall {
     max-width: 240px;
   }
 
-  .sp-strip--hero {
+  .sp-strip {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-areas:
       "wide wide"
@@ -3232,9 +3182,9 @@ body.product {
     max-width: none;
   }
 
-  .sp-strip--hero .sp-shot--home { grid-area: home; }
-  .sp-strip--hero .sp-shot--wide { grid-area: wide; }
-  .sp-strip--hero .sp-shot--watch { grid-area: watch; }
+  .sp-strip .sp-shot--home { grid-area: home; }
+  .sp-strip .sp-shot--wide { grid-area: wide; }
+  .sp-strip .sp-shot--watch { grid-area: watch; }
 }
 
 @media (max-width: 520px) {
@@ -3242,7 +3192,7 @@ body.product {
     font-size: clamp(2.25rem, 11vw, 3.2rem);
   }
 
-  .sp-strip--hero .sp-shot figcaption {
+  .sp-strip .sp-shot figcaption {
     display: none;
   }
 }

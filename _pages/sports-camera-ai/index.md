@@ -33,10 +33,8 @@ Sports Camera AI is free for iPhone with iOS 17 or later. You need an account to
 
 **Delete your account.** In the app, open Account and choose Delete account. This removes your account, your teams, and every recording and video they hold.
 
-**If you record with two phones, update both.**
-
 ## Contact
 
 Questions, bug reports and ideas: [{{ site.sportscamai.email }}](mailto:{{ site.sportscamai.email }}). Please include your iPhone model and iOS version.
 
-[What’s new in 1.4](/sportscamai/) · [Privacy policy](/sportscamai/privacy/) · [Back to the Sports Camera AI project]({{ '/work/sports-cam-ai/' | relative_url }})
+[What’s new in 1.4](/sportscamai/#new) · [Privacy policy](/sportscamai/privacy/) · [Back to the Sports Camera AI project]({{ '/work/sports-cam-ai/' | relative_url }})

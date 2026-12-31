@@ -69,4 +69,4 @@ We will update this policy before releasing a version that changes what is colle
 
 [{{ site.sportscamai.email }}](mailto:{{ site.sportscamai.email }})
 
-[Back to support](/sports-camera-ai/)
+[Sports Camera AI](/sportscamai/) · [Back to support](/sports-camera-ai/)
