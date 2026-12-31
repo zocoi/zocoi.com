@@ -1,0 +1,223 @@
+---
+layout: default
+title: "Sports Camera AI — Record every angle. Keep every score."
+description: "Sports Camera AI films an indoor game with two iPhones on one tripod: a court check, one follow video, and scores, roster and player stats."
+permalink: /sportscamai/
+body_class: product
+---
+
+{% assign store = site.sportscamai.app_store_url | strip %}
+<div class="sp">
+  <section class="sp-hero" aria-labelledby="sp-title">
+    <div class="container">
+      <p class="sp-meta">
+        <img src="{{ '/public/images/work/sportscam-icon-light.webp' | relative_url }}" width="52" height="52" alt="" decoding="async">
+        <span class="sp-meta__name">Sports Camera AI</span>
+        <span class="sp-meta__version">Version {{ site.sportscamai.version }}</span>
+      </p>
+      <h1 id="sp-title"><span>Record every angle.</span> <em>Keep every score.</em></h1>
+      <div class="sp-hero__intro">
+        <p>Two iPhones on one tripod film each half of the court with the rear ultra-wide camera. Short chirps line the halves up, the server joins them into one follow video that pans with the play, and the score, roster and player stats stay with the game.</p>
+        <div class="sp-hero__actions">
+          {% if store != "" %}
+            <a class="button" href="{{ store }}" target="_blank" rel="noopener">Download on the App Store <span aria-hidden="true">↗</span></a>
+          {% endif %}
+          <p class="sp-links">
+            <a class="text-link" href="#new">What’s new in {{ site.sportscamai.version }}</a>
+            <a class="text-link" href="{{ '/sports-camera-ai/' | relative_url }}">Support</a>
+            <a class="text-link" href="{{ '/sportscamai/privacy/' | relative_url }}">Privacy</a>
+          </p>
+        </div>
+      </div>
+      <dl class="facts sp-facts">
+        <div><dt>Records</dt><dd>4K at 30 fps or 1080p at 60</dd></div>
+        <div><dt>Works with</dt><dd>Two iPhones, or one</dd></div>
+        <div><dt>Runs on</dt><dd>iPhone, iOS 17 or later</dd></div>
+      </dl>
+      <div class="sp-strip sp-strip--hero reveal">
+        <figure class="sp-shot sp-shot--home">
+          <span class="screen"><img src="{{ '/public/images/sportscamai/home.webp' | relative_url }}" width="720" height="1565" alt="Sports Camera AI Home screen, titled Storm: a navy Game Day card with a Ready to record chip, an Open camera button, about 10 hours of storage left and Pair phones; below it, the latest game, and the tabs Home, Games, Players and Account." decoding="async"></span>
+          <figcaption>Home, with the latest game.</figcaption>
+        </figure>
+        <figure class="sp-shot sp-shot--wide">
+          <span class="screen"><img src="{{ '/public/images/sportscamai/recording.webp' | relative_url }}" width="1320" height="607" alt="The first phone recording: a court view with a red REC 15:42 status pill, a Phones connected chip, a moon control, a gear button and a Hold to stop control." decoding="async"></span>
+          <figcaption>Recording, with the pair linked.</figcaption>
+        </figure>
+        <figure class="sp-shot sp-shot--watch">
+          <span class="screen"><img src="{{ '/public/images/sportscamai/watch.webp' | relative_url }}" width="720" height="1565" alt="Game screen for Storm v Bears: a court video frame, a navy scoreboard showing Storm 52, Bears 46 and Edit score, and Players and stats with Ben Cole at 8 points, 3 rebounds and 2 assists." decoding="async"></span>
+          <figcaption>Watch and score.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section sp-section" id="setup" aria-labelledby="sp-setup-title">
+    <div class="container case-split sp-split">
+      <div class="case-copy sp-copy reveal">
+        <p class="sp-kicker">Setup</p>
+        <h2 id="sp-setup-title">Two phones, one recording.</h2>
+      </div>
+      <div class="case-copy sp-copy reveal">
+        <p>Mount two iPhones side by side on one tripod at midcourt, one aimed at each basket, with the center circle in both views. On the second phone, scan the code shown on the first. Both phones are signed in to the same account.</p>
+        <p>Each phone films its half with the rear ultra-wide camera. Choose 4K at 30 fps for the sharpest picture, or 1080p at 60 for smoother motion and smaller files; the second phone uses the first phone’s choice. Before each recording the app sets and locks exposure, white balance and focus so the two halves match. If it cannot lock, it tells you and records anyway.</p>
+        <p>The first phone starts and stops both recordings. The link between them is sealed after pairing, and the phones reconnect by themselves if it drops.</p>
+        <dl class="sp-specs">
+          <div><dt>4K at 30 fps</dt><dd>Sharpest picture. About 32 GB per phone for a two-hour game.</dd></div>
+          <div><dt>1080p at 60 fps</dt><dd>Smoother motion, softer picture. About 9 GB per phone for a two-hour game.</dd></div>
+        </dl>
+      </div>
+    </div>
+    <div class="container sp-media sp-media--mixed reveal">
+      <figure class="sp-shot sp-shot--tall">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/pair.webp' | relative_url }}" width="720" height="1565" alt="Pair phones screen: a court drawing with two phones and their view cones above the steps Pair, Frame and Record; Show a code for the first phone and Scan the code for the second." loading="lazy" decoding="async"></span>
+        <figcaption>Pair by code: show it on the first phone, scan it on the second.</figcaption>
+      </figure>
+      <figure class="sp-shot sp-shot--wide">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/ready.webp' | relative_url }}" width="1320" height="607" alt="Camera screen on one phone: the court framed by focus corners, a Ready status, a 30 second timer, the words Ready. Frame the court. and the record button." loading="lazy" decoding="async"></span>
+        <figcaption>Ready on the phone: frame one half; one tap starts both recordings.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-section sp-section sp-section--night" id="check" aria-labelledby="sp-check-title">
+    <div class="container case-split sp-split sp-split--flip">
+      <div class="case-copy sp-copy reveal">
+        <p class="sp-kicker">Court check</p>
+        <h2 id="sp-check-title">Can you see all four corners?</h2>
+        <p>Before a paired recording starts, each phone takes a photo of its half of the court. The app shows both photos side by side and measures how much the views overlap.</p>
+        <p>Confirm that all four corners of the court are visible, and recording starts. If a corner is missing, or the overlap is too small, the app says how to move the tripod or turn the phones inward, and lets you check again. The check allows for phones tilted down at the court. Nothing is recorded until you confirm.</p>
+        <p>If the second phone has an older version of the app, the app explains that the court check needs an update and offers to record on this phone alone instead.</p>
+      </div>
+      <figure class="sp-shot reveal">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/court-check.webp' | relative_url }}" width="1320" height="566" alt="Court check screen: two court photos labelled This phone and Second phone, the line Views overlap by 54 degrees, and the question Can you see all four corners?" loading="lazy" decoding="async"></span>
+        <figcaption>Two photos, one question. The app measures the overlap: 54° here.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-section sp-section" id="record" aria-labelledby="sp-record-title">
+    <div class="container case-split sp-split">
+      <div class="case-copy sp-copy reveal">
+        <p class="sp-kicker">Recording</p>
+        <h2 id="sp-record-title">One tap records both halves.</h2>
+        <p>Tap Record on the first phone. Both phones start together, and a countdown gives you time to raise the rig: off, 10, 30 or 60 seconds, with a beep you can hear from the tripod. Hold the stop button until its ring fills to finish.</p>
+        <p>Each phone saves the game as one-minute files. If a battery runs out or the app closes, everything up to that point is kept and repaired the next time the app opens. The camera preview can be dimmed while the phones keep recording.</p>
+        <p>When you stop, the recording is saved on the phone. Tap Upload game to send it; uploads carry on while the phone is locked and resume if the app closes. One phone works too: record, watch, upload and export straight from the phone.</p>
+      </div>
+      <div class="sp-media sp-media--mixed sp-media--wide-first reveal">
+        <figure class="sp-shot sp-shot--wide">
+          <span class="screen"><img src="{{ '/public/images/sportscamai/countdown.webp' | relative_url }}" width="1320" height="607" alt="Countdown over the court view: a large 30, Get into position, a Starts in 0:30 status and a button to cancel." loading="lazy" decoding="async"></span>
+          <figcaption>Thirty seconds to raise the rig.</figcaption>
+        </figure>
+        <figure class="sp-shot sp-shot--tall">
+          <span class="screen"><img src="{{ '/public/images/sportscamai/saved.webp' | relative_url }}" width="720" height="1565" alt="Saved sheet over the camera: a green check, Saved 0:12, the recording is on this phone, and the buttons Upload game, View recording and Later." loading="lazy" decoding="async"></span>
+          <figcaption>Saved 0:12. The recording waits on the phone until you upload it.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="case-section sp-section sp-section--night" id="games" aria-labelledby="sp-games-title">
+    <div class="container case-split sp-split">
+      <div class="case-copy sp-copy reveal">
+        <p class="sp-kicker">Games</p>
+        <h2 id="sp-games-title">The game, then the book.</h2>
+      </div>
+      <div class="case-copy sp-copy reveal">
+        <p>Every game has a plain state: Uploading, Waiting, Processing 50%, Ready, Check when the video needs a look, or Failed. Filter the library by All, On device, Processing or Ready. A finished game plays in the app, and the same follow video can be watched on the web.</p>
+        <p>Set the final score, or change it later, with minus and plus or by typing it. Add players to a game from the roster or create a new one with a name and shirt number. The game’s name, opponent and day played can be edited too.</p>
+        <p>Enter seven counts for each player in a game: points, rebounds, assists, steals, blocks, turnovers and fouls. The Players tab keeps the roster and adds each player’s career totals from the stats entered in every game.</p>
+      </div>
+    </div>
+    <div class="container sp-grid sp-grid--four reveal">
+      <figure class="sp-shot">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/games.webp' | relative_url }}" width="720" height="1565" alt="Games screen with the All filter: a 12-second recording marked Uploaded, and Storm v Bears marked Ready with the score Storm 52, Bears 46." loading="lazy" decoding="async"></span>
+        <figcaption>All games: on device and ready, each with its state.</figcaption>
+      </figure>
+      <figure class="sp-shot">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/processing.webp' | relative_url }}" width="720" height="1565" alt="Games screen with the Processing filter: Storm v Hawks with a Processing 50% bar, and a recording Uploading 68%." loading="lazy" decoding="async"></span>
+        <figcaption>Processing: the video is being built, with its progress.</figcaption>
+      </figure>
+      <figure class="sp-shot">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/player-stats.webp' | relative_url }}" width="720" height="1454" alt="Player stats sheet for Ben Cole, shirt 7: points 12, rebounds 5, assists 4, steals 1, blocks 0, turnovers 2 and fouls 3, with game totals below." loading="lazy" decoding="async"></span>
+        <figcaption>Player stats: seven counts for one game.</figcaption>
+      </figure>
+      <figure class="sp-shot">
+        <span class="screen"><img src="{{ '/public/images/sportscamai/career.webp' | relative_url }}" width="720" height="1454" alt="Player sheet for Ben Cole, shirt 7: career totals of 20 points, 8 rebounds, 6 assists, 1 steal, 0 blocks, 3 turnovers and 4 fouls." loading="lazy" decoding="async"></span>
+        <figcaption>Players: shirt number, details and career totals.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="case-section case-section--amber" aria-label="Two phones, one follow video">
+    <div class="container case-statement reveal">
+      <blockquote>
+        <p>“Two phones.<br>One follow video.”</p>
+      </blockquote>
+      <p class="case-statement__note">Short chirps from the phones line the two recordings up to the frame. Upload a game and the server joins the halves into one follow video that pans with the play. Your games, roster and stats stay in one account, in the app and on the web.</p>
+    </div>
+  </section>
+
+  <section class="case-section sp-section" id="new" aria-labelledby="sp-new-title">
+    <div class="container sp-new">
+      <div class="case-copy sp-copy reveal">
+        <p class="sp-kicker">Release notes</p>
+        <h2 id="sp-new-title">New in {{ site.sportscamai.version }}.</h2>
+        <p class="sp-new__meta">Version 1.4.0 · December 2026</p>
+      </div>
+      <div class="reveal">
+        <ol class="sp-changelog">
+          <li>
+            <h3>Game Day, redesigned.</h3>
+            <p>Home leads with Record a game, the latest game and the storage left on the phone for recording. The signed-in app has four tabs: Home, Games, Players and Account.</p>
+          </li>
+          <li>
+            <h3>Scores and player stats.</h3>
+            <p>Set a game’s final score, add players from the roster or create a new one, and enter points, rebounds, assists, steals, blocks, turnovers and fouls for each player. The Players tab keeps the roster and each player’s career totals.</p>
+          </li>
+          <li>
+            <h3>A library with named states.</h3>
+            <p>Games filters by All, On device, Processing and Ready. Every card says what is happening, from Uploading and Waiting to Processing 50% and Ready, or Check when a video needs a look.</p>
+          </li>
+          <li>
+            <h3>A steadier pair.</h3>
+            <p>The second phone stays paired when the link drops, and the storage estimate follows the quality you choose.</p>
+          </li>
+        </ol>
+        <p class="sp-changelog__note">If you record with two phones, update both.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sp-get" aria-labelledby="sp-get-title">
+    <div class="container sp-get__inner">
+      <div class="sp-get__lead reveal">
+        <p class="sp-meta">
+          <img src="{{ '/public/images/work/sportscam-icon-light.webp' | relative_url }}" width="52" height="52" alt="" decoding="async">
+          <span class="sp-meta__name">Sports Camera AI</span>
+          <span class="sp-meta__version">Version {{ site.sportscamai.version }}</span>
+        </p>
+        <h2 id="sp-get-title">Free on the App Store.</h2>
+        <p class="sp-get__body">For iPhone with iOS 17 or later. Sign in with email, Google or Apple; your account keeps the team, roster, games and stats together.</p>
+        <div class="sp-get__actions">
+          {% if store != "" %}
+            <a class="button" href="{{ store }}" target="_blank" rel="noopener">Download on the App Store <span aria-hidden="true">↗</span></a>
+          {% endif %}
+          <p class="sp-links">
+            <a class="text-link" href="{{ '/sports-camera-ai/' | relative_url }}">Support</a>
+            <a class="text-link" href="{{ '/sportscamai/privacy/' | relative_url }}">Privacy policy</a>
+            <a class="text-link" href="{{ '/work/sports-cam-ai/' | relative_url }}">Read the project story</a>
+          </p>
+        </div>
+      </div>
+      <ul class="sp-get__notes reveal">
+        <li>An account is needed to use the app.</li>
+        <li>Recording needs the rear ultra-wide camera. iPhones without one can still watch games and keep scores, players and stats.</li>
+        <li>One phone works too: record, watch, upload and export straight from the phone.</li>
+      </ul>
+    </div>
+    <div class="container sp-get__fine">
+      <p>Screens on this page are from the iPhone simulator, with sample team, game and stat data.</p>
+    </div>
+  </section>
+</div>

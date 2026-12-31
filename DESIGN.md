@@ -15,6 +15,7 @@ Square corners throughout. No gradients, no shadows, no decorative rules or card
 - **Home** (`/`, `_layouts/home.html`): Experience. Night stage; mint and court double bill; paper chapters; amber Writing band; full-bleed contact rows; night footer.
 - **Work index** (`/work/`): night header, mint Toward June item, night Sports Camera AI item with the court photograph and join diagram.
 - **Case pages** (`/work/toward-june/`, `/work/sports-cam-ai/`, `_layouts/project.html`): night hero, paper and mint sections, amber statement band, night next-project band.
+- **Product page** (`/sportscamai/`, `_pages/sportscamai/index.html`): night hero and screen strip, paper and night sections that alternate with the app screens, amber statement band, paper release notes, night "Get" section, night footer. Header and footer match the night header used on home, work and case pages.
 - **Writing index** (`/blog/`), **About** (`/about`), **posts**, **Sports Camera AI support and privacy**: Read. Paper field, 68ch measure, Archivo page titles, Erode prose.
 - **Legacy pages**: reachable, `noindex`, `sitemap: false`, out of navigation.
 
@@ -64,7 +65,8 @@ Body: `clamp(1.0625rem, 0.98rem + 0.25vw, 1.1875rem)` at 1.55. Reading measure 6
 - **Work index**: items are 5/7 (copy, screens) for Toward June and 7/5 (copy, stacked court + join diagram) for Sports Camera AI. On phones the June screens stack, report card full width and tutor at 74% right.
 - **Case pages**: night hero grid 7/5 — title, byline, lede left; facts and actions right. The App Store button appears first when the page sets `app_store` and `sportscamai.app_store_url` is not empty, then text links ("Support and privacy", "All work"). Galleries sit on screen-white mats inside mint or night bands. The amber band holds the pull-quote; the night next-project band is one large link with an amber "Next project" label.
 - **Reading pages**: `.prose` at 68ch. Blog index has a 7/5 head and ruled date/title rows. Posts use an Erode 500 title, Archivo 600 date and a two-column previous/next nav. Support pairs the app icon with the title.
-- **Footer**: `.foot-inner` is the inline-size container (1328px at desktop). The mark's ink runs margin to margin at every width (56 → 1383 at 1440). Below it: tagline, two link columns, base row (©, place, RSS) and the court photo credit.
+- **Product page**: hero (icon, name, version, two-line h1, lede 7fr + actions 5fr, three facts; screen strip 1/2.2/1 with the wide recording view between two tall phone screens, captions hidden at ≤520px), then Setup 5/7 with a quality facts list and a mixed pair (tall phone + wide camera view), Court check 7/5 flipped (wide screen left, copy right; copy first in the DOM), Recording 5/7 with a mixed pair (wide first), Games 5/7 with a four-up screen row (2×2 at ≤980px), amber statement, release notes 4/8, Get 7/5 with notes and simulator fine print.
+- **Footer**: `.foot-inner` is the inline-size container (1328px at desktop). The mark's ink runs margin to margin at every width (56 → 1383 at 1440). Below it: tagline, two link groups (Elsewhere; Sports Camera AI: The app, Support, Privacy), base row (©, place, RSS) and the court photo credit.
 
 ## Motion
 
@@ -80,7 +82,7 @@ Body: `clamp(1.0625rem, 0.98rem + 0.25vw, 1.1875rem)` at 1.55. Reading measure 6
 ## Imagery
 
 - Toward June: real product screens (report card, tutor whiteboard, Hero Quest reading flow, Hero Quest play screen) captured at 2x from towardjune.com and encoded as WebP, shown on `--screen` mats.
-- Sports Camera AI: real app icon (light, dark, tinted) in the hero, case page and support header; the real indoor-court photograph (CC0, credited in the footer); a drawn two-phone join diagram with an amber pulse and link. No app stills were supplied; the court is never shown as an app screen.
+- Sports Camera AI: twelve real iPhone-simulator screens from version 1.4 in `public/images/sportscamai/` (Home, Pair phones, Saved sheet, Games, Processing filter, game watch, player stats, player career totals, court check, Ready, countdown, recording), shown on `--screen` mats; landscape camera frames are 1320×607, phone screens 720×1565 or 720×1454. The real app icon (light, dark, tinted) appears in the hero, closing section, case page, home panel and support header; the indoor-court photograph (CC0, credited in the footer) and the drawn two-phone join diagram with an amber pulse and link remain on the home, work index and case page.
 - Social card: `public/images/og.png`, 1200×630, rebuilt in the Double Feature look by `scripts/make-og-card.mjs` (night stage, amber wordmark, Archivo headline with Erode italic, mint and court panels, sentence-case product names).
 
 No invented customer quotes, metrics, rankings or press. No "first" or "only" claims.
@@ -92,13 +94,13 @@ No invented customer quotes, metrics, rankings or press. No "first" or "only" cl
 - Current navigation item carries `aria-current="page"` (Work, About, Writing).
 - Header and footer links, standalone text links, pager links, the wordmark and buttons have tap targets of about 40–48px.
 - Semantic landmarks, one h1 per page, labelled sections, real alt text on product screens, the court and the join diagram; external links show ↗ with `aria-hidden`.
-- Support stays at `/sports-camera-ai/`; the old `/sportscamai/` redirects there; the privacy policy keeps `/sportscamai/privacy/` because the App Store listing links to it.
+- `/sportscamai/` is the product page; `/sports-camera-ai/` stays the support page (the App Store support URL); the privacy policy keeps `/sportscamai/privacy/` because the App Store listing links to it. The old `_redirects` rule from `/sportscamai` to `/sports-camera-ai/` was removed so the product page serves.
 - No analytics, advertising or tracking scripts; the privacy policy says so.
 
 ## Known constraints and deliberate exceptions
 
-- `sportscamai.app_store_url` holds the live US listing. The home chapter, support page and case pages read it and hide the store button when it is empty.
-- App stills are pending; the court photograph and join diagram are the stand-in. No video exists; the court drift is the moving picture.
+- `sportscamai.app_store_url` holds the live US listing. The home chapter, product page, support page and case pages read it and hide the store button when it is empty. `sportscamai.version` is "1.4".
+- Product-page screens are simulator captures with sample team, game and stat data, stated in the fine print. Update the stills when the app UI changes. No video exists; the court drift is the moving picture.
 - `_redirects` rules for old `/page2`–`/page10` URLs cannot be exercised locally; a Netlify preview test is still required.
 - `assets/d3.unconf.pdf` is a real content asset linked from the 2014 "Towards reusable charts" post and stays in the sitemap. The Google verification file is `sitemap: false`.
 - `syntax.css` still reads `--paper-3` and `--pine`; both remain in the token set.
