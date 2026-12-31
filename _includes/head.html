@@ -3,8 +3,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="{% if page.body_class == 'home' or page.body_class == 'work' or page.body_class == 'case' or page.body_class == 'product' %}#0b100e{% else %}#f4f1ea{% endif %}">
   {% seo %}
-  <meta property="og:image:alt" content="{{ site.image_alt }}">
-  <meta name="twitter:image:alt" content="{{ site.image_alt }}">
+  <meta property="og:image:alt" content="{{ page.image_alt | default: site.image_alt }}">
+  <meta name="twitter:image:alt" content="{{ page.image_alt | default: site.image_alt }}">
   {% feed_meta %}
 
   <link rel="stylesheet" href="{{ '/public/css/site.css' | relative_url }}">

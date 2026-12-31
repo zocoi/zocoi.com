@@ -1,26 +1,12 @@
 // Builds the 1200x630 social card at public/images/og.png.
-// It writes a temporary, self-contained page, renders it in headless Chrome at
-// 2x, then downsizes it. Needs Google Chrome and ImageMagick (`magick`).
-// Set CHROME or MAGICK to use other binaries.
-import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
-import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { dataUrl, renderCard } from "./card.mjs";
 
-const chrome =
-  process.env.CHROME ??
-  "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
-const magick = process.env.MAGICK ?? "magick";
-
-const b64 = (path, mime) =>
-  `data:${mime};base64,${readFileSync(path).toString("base64")}`;
-
-const archivo = b64("public/fonts/archivo-var.woff2", "font/woff2");
-const erode400 = b64("public/fonts/erode-400.woff2", "font/woff2");
-const erodeItalic = b64("public/fonts/erode-400-italic.woff2", "font/woff2");
-const report = b64("public/images/work/tj-report.webp", "image/webp");
-const court = b64("public/images/work/court.webp", "image/webp");
-const appIcon = b64("public/images/work/sportscam-icon-light.webp", "image/webp");
+const archivo = dataUrl("public/fonts/archivo-var.woff2", "font/woff2");
+const erode400 = dataUrl("public/fonts/erode-400.woff2", "font/woff2");
+const erodeItalic = dataUrl("public/fonts/erode-400-italic.woff2", "font/woff2");
+const report = dataUrl("public/images/work/tj-report.webp", "image/webp");
+const court = dataUrl("public/images/work/court.webp", "image/webp");
+const appIcon = dataUrl("public/images/work/sportscam-icon-light.webp", "image/webp");
 
 const html = `<!doctype html>
 <html lang="en">
@@ -194,47 +180,4 @@ const html = `<!doctype html>
 </html>
 `;
 
-const run = (cmd, args) =>
-  execFileSync(cmd, args, {
-    stdio: ["ignore", "ignore", "pipe"],
-    timeout: 60_000,
-  });
-
-let failed = false;
-const dir = mkdtempSync(join(tmpdir(), "og-card-"));
-try {
-  const page = join(dir, "card.html");
-  const shot = join(dir, "card-2x.png");
-  writeFileSync(page, html);
-
-  run(chrome, [
-    "--headless",
-    "--disable-gpu",
-    "--no-first-run",
-    "--no-default-browser-check",
-    `--user-data-dir=${join(dir, "profile")}`,
-    "--force-device-scale-factor=2",
-    "--window-size=1200,630",
-    `--screenshot=${shot}`,
-    `file://${page}`,
-  ]);
-
-  run(magick, [
-    shot,
-    "-resize",
-    "1200x630",
-    "-strip",
-    "-define",
-    "png:compression-level=9",
-    "public/images/og.png",
-  ]);
-} catch (error) {
-  failed = true;
-  console.error("Could not build the card.");
-  console.error(error.stderr?.toString().trim() || error.message);
-} finally {
-  rmSync(dir, { recursive: true, force: true });
-}
-
-if (failed) process.exit(1);
-console.log("wrote public/images/og.png (1200x630)");
+renderCard({ html, out: "public/images/og.png" });
