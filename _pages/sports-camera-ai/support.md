@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Sports Camera AI support
-subtitle: Support for the two-iPhone camera for indoor games.
+subtitle: How to set up and use the two-iPhone camera for indoor games.
 permalink: /sports-camera-ai/support/
 description: Support for Sports Camera AI, the two-iPhone camera for indoor games.
 app_store: true
