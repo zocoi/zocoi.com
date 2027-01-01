@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Sports Camera AI privacy policy
-permalink: /sportscamai/privacy/
+permalink: /sports-camera-ai/privacy/
 description: What the Sports Camera AI app does with your information.
 ---
 
@@ -69,4 +69,4 @@ We will update this policy before releasing a version that changes what is colle
 
 [{{ site.sportscamai.email }}](mailto:{{ site.sportscamai.email }})
 
-[Sports Camera AI](/sportscamai/) · [Back to support](/sports-camera-ai/)
+[Sports Camera AI](/sports-camera-ai/) · [Back to support](/sports-camera-ai/support/)

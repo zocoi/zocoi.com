@@ -19,3 +19,10 @@
 /page8/ /blog/page8/ 301
 /page9/ /blog/page9/ 301
 /page10/ /blog/page10/ 301
+
+# Old Sports Camera AI slug
+/sportscamai /sports-camera-ai/ 301
+/sportscamai/ /sports-camera-ai/ 301
+/sportscamai/privacy /sports-camera-ai/privacy/ 301
+/sportscamai/privacy/ /sports-camera-ai/privacy/ 301
+/public/images/sportscamai/* /public/images/sports-camera-ai/:splat 301

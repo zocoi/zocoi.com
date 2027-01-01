@@ -1,8 +1,8 @@
 ---
 layout: page
-title: Sports Camera AI
+title: Sports Camera AI support
 subtitle: Support for the two-iPhone camera for indoor games.
-permalink: /sports-camera-ai/
+permalink: /sports-camera-ai/support/
 description: Support for Sports Camera AI, the two-iPhone camera for indoor games.
 app_store: true
 ---
@@ -37,4 +37,4 @@ Sports Camera AI is free for iPhone with iOS 17 or later. You need an account to
 
 Questions, bug reports and ideas: [{{ site.sportscamai.email }}](mailto:{{ site.sportscamai.email }}). Please include your iPhone model and iOS version.
 
-[What’s new in 1.4](/sportscamai/#new) · [Privacy policy](/sportscamai/privacy/) · [Back to the Sports Camera AI project]({{ '/work/sports-cam-ai/' | relative_url }})
+[What’s new in 1.4](/sports-camera-ai/#new) · [Privacy policy](/sports-camera-ai/privacy/) · [Back to the Sports Camera AI project]({{ '/work/sports-cam-ai/' | relative_url }})

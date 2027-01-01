@@ -1,13 +1,13 @@
-// Builds the 1200x630 share image for /sportscamai/ at
-// public/images/sportscamai/og.png.
+// Builds the 1200x630 share image for /sports-camera-ai/ at
+// public/images/sports-camera-ai/og.png.
 import { dataUrl, renderCard, sportscamaiVersion } from "./card.mjs";
 
 const archivo = dataUrl("public/fonts/archivo-var.woff2", "font/woff2");
 const erode400 = dataUrl("public/fonts/erode-400.woff2", "font/woff2");
 const erodeItalic = dataUrl("public/fonts/erode-400-italic.woff2", "font/woff2");
 const appIcon = dataUrl("public/images/work/sportscam-icon-light.webp", "image/webp");
-const home = dataUrl("public/images/sportscamai/home.webp", "image/webp");
-const watch = dataUrl("public/images/sportscamai/watch.webp", "image/webp");
+const home = dataUrl("public/images/sports-camera-ai/home.webp", "image/webp");
+const watch = dataUrl("public/images/sports-camera-ai/watch.webp", "image/webp");
 const version = sportscamaiVersion();
 
 const html = `<!doctype html>
@@ -136,7 +136,7 @@ const html = `<!doctype html>
     <h1><span>Record every angle.</span><em>Keep every score.</em></h1>
     <div class="foot">
       <p class="line">Two phones. One follow video.</p>
-      <p class="url">zocoi.com/sportscamai</p>
+      <p class="url">zocoi.com/sports-camera-ai</p>
     </div>
   </section>
   <section class="right">
@@ -147,4 +147,4 @@ const html = `<!doctype html>
 </html>
 `;
 
-renderCard({ html, out: "public/images/sportscamai/og.png" });
+renderCard({ html, out: "public/images/sports-camera-ai/og.png" });
